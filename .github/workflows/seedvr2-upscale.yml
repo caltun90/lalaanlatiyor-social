@@ -15,7 +15,7 @@ permissions:
 jobs:
   upscale:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
@@ -58,6 +58,7 @@ jobs:
         with: { name: 'upscale-${{ matrix.i }}', path: /tmp/cikti/, retention-days: 3, if-no-files-found: ignore }
   teslim:
     needs: upscale
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
