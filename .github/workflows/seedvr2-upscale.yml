@@ -1,0 +1,70 @@
+name: seedvr2-upscale
+# SeedVR2 (ByteDance, Apache 2.0) ile gorsel/video cozunurluk artirma. GPU yok: Actions CPU'da DENEME.
+# Kod sabit surumden cekilir (numz/ComfyUI-SeedVR2_VideoUpscaler f7362118, Apache 2.0); model HuggingFace'ten iner.
+# Tetikleme: gh workflow run seedvr2-upscale.yml -f girdi=<depodaki klasor ya da dosya> -f cozunurluk=1440
+on:
+  workflow_dispatch:
+    inputs:
+      girdi:      { description: 'Depodaki gorsel klasoru ya da tek dosya', required: true }
+      cozunurluk: { description: 'Hedef kisa kenar (px)', required: true, default: '1440' }
+      adet:       { description: 'En fazla kac gorsel (sirali ilk N)', required: true, default: '4' }
+      model:      { description: 'DiT modeli', required: true, default: 'seedvr2_ema_3b_fp16.safetensors' }
+      dal:        { description: 'Teslim dali', required: true, default: 'render/upscale' }
+permissions:
+  contents: write
+jobs:
+  upscale:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        i: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Kurulum (CPU torch + sabit surum SeedVR2)
+        run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          git init -q /tmp/svr && cd /tmp/svr && git remote add origin https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler
+          git fetch -q --depth 1 origin f7362118d67db1045f4374428a0f5c814c7d0b7a && git checkout -q FETCH_HEAD
+          grep -v '^torch' requirements.txt > /tmp/req.txt && pip install -q -r /tmp/req.txt
+      - uses: actions/cache@v4
+        with: { path: /tmp/svr_models, key: 'svr-${{ inputs.model }}' }
+      - name: Bu parcanin dosyalari
+        run: |
+          mkdir -p /tmp/girdi /tmp/cikti
+          if [ -f "${{ inputs.girdi }}" ]; then cp "${{ inputs.girdi }}" /tmp/girdi/; else
+            ls "${{ inputs.girdi }}" | grep -iE '\.(png|jpe?g|webp)$' | sort | head -n ${{ inputs.adet }} | awk -v n=4 -v i=${{ matrix.i }} 'NR%n==i' \
+              | while read f; do cp "${{ inputs.girdi }}/$f" /tmp/girdi/; done; fi
+          ls /tmp/girdi | wc -l
+      - name: Upscale (sure olcumu dahil)
+        run: |
+          [ -z "$(ls /tmp/girdi)" ] && exit 0
+          cd /tmp/svr
+          for f in /tmp/girdi/*; do
+            T0=$(date +%s)
+            python3 inference_cli.py "$f" --output /tmp/cikti/ --output_format png --cuda_device cpu \
+              --dit_model "${{ inputs.model }}" --model_dir /tmp/svr_models --resolution ${{ inputs.cozunurluk }} \
+              --batch_size 1 --vae_encode_tiled --vae_decode_tiled --color_correction lab || echo "HATA $f"
+            echo "SURE $(basename $f) $(( $(date +%s)-T0 )) sn" | tee -a /tmp/cikti/sureler.txt
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: 'upscale-${{ matrix.i }}', path: /tmp/cikti/, retention-days: 3, if-no-files-found: ignore }
+  teslim:
+    needs: upscale
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1, sparse-checkout: .github }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'upscale-*', path: cikti, merge-multiple: false }
+      - run: |
+          git config user.name "seedvr2"; git config user.email "actions@users.noreply.github.com"
+          D="${{ inputs.dal }}"
+          git fetch --depth 1 origin "$D" 2>/dev/null && git checkout -B "$D" FETCH_HEAD || git checkout --orphan "$D"
+          git rm -rq --cached . 2>/dev/null || true
+          mkdir -p teslim && find cikti -type f -exec cp {} teslim/ \; && cat cikti/*/sureler.txt > teslim/sureler.txt 2>/dev/null || true
+          git add -f teslim && git commit -qm "seedvr2: ${{ inputs.girdi }}" && git push -q origin "HEAD:$D"
