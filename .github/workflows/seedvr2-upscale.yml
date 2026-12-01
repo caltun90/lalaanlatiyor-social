@@ -30,6 +30,9 @@ jobs:
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           git init -q /tmp/svr && cd /tmp/svr && git remote add origin https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler
           git fetch -q --depth 1 origin f7362118d67db1045f4374428a0f5c814c7d0b7a && git checkout -q FETCH_HEAD
+          # CPU'da 'cpu:0' gecersiz sayiliyor (safetensors); duz 'cpu' kullan
+          sed -i 's/    return f"{platform_type}:{device_id}"/    return "cpu" if platform_type == "cpu" else f"{platform_type}:{device_id}"/' inference_cli.py
+          grep -n 'return "cpu" if platform_type' inference_cli.py
           grep -v '^torch' requirements.txt > /tmp/req.txt && pip install -q -r /tmp/req.txt
       - uses: actions/cache@v4
         with: { path: /tmp/svr_models, key: 'svr-${{ inputs.model }}' }
@@ -67,4 +70,4 @@ jobs:
           git fetch --depth 1 origin "$D" 2>/dev/null && git checkout -B "$D" FETCH_HEAD || git checkout --orphan "$D"
           git rm -rq --cached . 2>/dev/null || true
           mkdir -p teslim && find cikti -type f -exec cp {} teslim/ \; && cat cikti/*/sureler.txt > teslim/sureler.txt 2>/dev/null || true
-          ls teslim; git add -f teslim; git commit -qm "seedvr2: ${{ inputs.girdi }}" || { echo "teslim edilecek dosya yok"; exit 0; }; git push -q origin "HEAD:$D"
+          ls teslim; git sparse-checkout disable 2>/dev/null || true; git add -f teslim; git commit -qm "seedvr2: ${{ inputs.girdi }}" || { echo "teslim edilecek dosya yok"; exit 0; }; git push -q origin "HEAD:$D"
