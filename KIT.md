@@ -4,6 +4,14 @@ Günlük zamanlanmış görev tamamen bulutta çalışır. Cem'in bilgisayarına
 
 > HAFTALIK ANALİZ (Cem, 25 Kasım 2026): İşe başlamadan bu dosyadan sonra `ANALIZ.md` dosyasının "Bu haftanın kararları" bölümünü oku ve uygula. ANALIZ.md yalnızca konu seçimi, kanca, başlık, kapak ve süre tercihlerinde yön verir, bu dosyadaki sınırlar içinde kalır. Bu dosyadaki kurallar, güvenlik, yapay zeka etiketi, video sayısı ve yayın saatleri her zaman önce gelir; çelişirse bu dosya geçerlidir.
 
+## 0. VIDIQ DERSLERİ (Cem, 2 Aralık 2026): uzun video ve iki kısa özet için
+Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülteni). Cem 2 Aralık 2026'da bütün kanallara uygulanmasını istedi. "İlk 2 saniye kancası" kuralını değiştirmez, onu sıkılaştırır; çelişen bir şey görürsen kanca kuralı ve KESİN KURALLAR önce gelir. Bölüm 2a (başlık ve kapak) KESİN KURAL olarak aynen geçerlidir; aşağıdakiler onun içinde uygulanır.
+1. GÖSTEREN KANCA (1,5 saniye testi): ilk kare, bölümün sonundaki dönüm noktasının görselidir (taç giyme, ferman, tahttan indirilme, sefer sonu); izleyici 1,5. saniyede ne olduğunu görür ama nasıl ya da neden olduğunu merak eder. Görsel depodaki hazır görsellerden seçilir; ağır sahne yasağı aynen geçerli. Kare kontrolüne 1,5. saniye karesi eklenir (0,0 / 0,5 / 1,0 / 1,5 / 1,9).
+2. TEK SORU: her bölüm insanların gerçekten sorduğu tek bir soruya cevap verir (örnek: "Kanuni oğlu Mustafa'yı neden öldürttü?"). Konu seçerken ve senaryo okunurken bu soru tek cümleyle yazılır; soruyla ilgisi olmayan anlatım kısaltılır. Başlık ve kapak yine 2a'daki gibi sert gerçekle yazılır, soru biçiminde değil.
+3. TAM HİKÂYE VE KÖPRÜ: uzun video kendi içinde biter, kancanın sözü karşılanır. Uzun videonun ve kısa özetlerin açıklamasının son cümlesi kanalda yayınlanmış bağlantılı bir bölüme gönderme yapar (aynı hanedan, aynı kişi ya da aynı dönem; örnek: "Mahidevran'ın hikâyesi de kanalda."). Gönderme log.json'daki gerçek bir bölüme olur, uydurulmaz. Ek ses üretilmez.
+4. TELEFON TESTİ: kapak telefonda küçük görünür. Kapağı `ffmpeg -i kapak.jpg -vf scale=360:-1 telefon.png` ile (kısa özetin ilk karesinde `scale=240:-1`) küçültüp Read ile aç. Yazı okunmuyorsa ya da yüz seçilmiyorsa düzelt.
+5. BÖLÜNMÜŞ KAPAK: bölüm bir dönüşüm anlatıyorsa (şehzade/padişah, saray/sürgün, zafer/yenilgi) uzun video kapağı ikiye bölünür: solda kişinin önceki hâli, sağda sonraki hâli. 2a'nın bütün kuralları geçerli: yazı sert gerçeği fiille söyler, yüzler açık kalır. `araclar/kapak.py` iki görseli desteklemiyorsa iki görseli 640x720 kırpıp `ffmpeg` hstack ile yan yana koy, sonra yazıyı kapak.py ile bas. Fark telefon boyutunda bir bakışta anlaşılmıyorsa tek görselli kapağa dön. Aynı kalıp art arda iki bölümde kullanılmaz.
+
 ## 1. Sabitler
 
 - Kanal: Lala Anlatıyor, YouTube @LalaAnlatiyor, kanal kimliği UC-PHvR1Mom6FRRiReVg2USQ.
