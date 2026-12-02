@@ -61,14 +61,17 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with: { fetch-depth: 1, sparse-checkout: .github }
       - uses: actions/download-artifact@v4
         with: { pattern: 'upscale-*', path: cikti, merge-multiple: false }
-      - run: |
-          git config user.name "seedvr2"; git config user.email "actions@users.noreply.github.com"
-          D="${{ inputs.dal }}"
-          git fetch --depth 1 origin "$D" 2>/dev/null && git checkout -B "$D" FETCH_HEAD || git checkout --orphan "$D"
-          git rm -rq --cached . 2>/dev/null || true
-          mkdir -p teslim && find cikti -type f -exec cp {} teslim/ \; && cat cikti/*/sureler.txt > teslim/sureler.txt 2>/dev/null || true
-          ls teslim; git sparse-checkout disable 2>/dev/null || true; git add -f teslim; git commit -qm "seedvr2: ${{ inputs.girdi }}" || { echo "teslim edilecek dosya yok"; exit 0; }; git push -q origin "HEAD:$D"
+      - name: Teslim dalina yaz
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          D="${{ inputs.dal }}"; W=$(mktemp -d); U="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
+          # teslim dali yalnizca teslim/ klasorunu tutar; depo dosyalari bu dala girmez
+          git clone -q --depth 1 --branch "$D" "$U" "$W" 2>/dev/null || { git init -q "$W"; git -C "$W" checkout -q -b "$D"; git -C "$W" remote add origin "$U"; }
+          mkdir -p "$W/teslim"
+          find cikti -type f -name "*.png" -exec cp {} "$W/teslim/" \; ; cat cikti/*/sureler.txt >> "$W/teslim/sureler.txt" 2>/dev/null || true
+          cd "$W"; git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add teslim; git commit -qm "seedvr2: ${{ inputs.girdi }}" || { echo "teslim edilecek dosya yok"; exit 0; }
+          git push -q origin "HEAD:$D"
