@@ -1,0 +1,332 @@
+{
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "brand": "LALA ANLATIYOR",
+ "title": "Kanuni Öz Oğlunu Boğdurdu",
+ "subtitle": "",
+ "size": [
+  1080,
+  1920
+ ],
+ "layout": "dikey",
+ "workdir": "work_a",
+ "output": "../../videos/2026-12-07-sehzade-mustafa-kisa-a.mp4",
+ "kanca": {
+  "yazi": "KANUNİ ÖZ OĞLUNU BOĞDURDU",
+  "gorsel": "00_hook",
+  "punto": 100,
+  "efekt": [
+   "toz"
+  ]
+ },
+ "sections": [
+  {
+   "label": "",
+   "pieces": [
+    {
+     "audio": "ka.wav",
+     "text": "Kanuni öz oğlunu boğdurdu. Peki neden? Bin beş yüz elli üç, Konya Ereğlisi yakınında Osmanlı ordugâhı. Şehzade Mustafa otuz sekiz yaşında, Kanuni Sultan Süleyman'ın en büyük oğlu. Annesi Mahidevran, Kanuni'nin ilk gözdesi. Halk onu seviyor, askerler onu seviyor. Pek çok kişi onu bir sonraki padişah olarak görüyor. Venedik elçisi, yeniçerilerin onu tahtta görmek istediğini yazıyor. Kanuni ise yaşlanmış, ayağındaki ağrılı hastalık yüzünden eskisi gibi sefere çıkamıyor. Orduda bir söylenti dolaşıyor: padişah tahtı bırakmalı. Ama sarayda Mustafa'yı istemeyenler var. Padişahın en sevdiği kadın Hürrem Sultan'ın da oğulları var. Hürrem'in kızı Mihrimah Sultan'la evli olan Sadrazam Rüstem Paşa da onun yanında. Yıllar önce Hürrem'in araya girmesiyle Mustafa, başkente yakın Manisa'dan uzaktaki Amasya'ya gönderilmişti. Şimdi İran'a sefer hazırlanıyor. Anadolu'ya gönderilen Rüstem Paşa padişaha bir haber yolluyor: Mustafa tahtı ele geçirmeye hazırlanıyor. Bazı kaynaklar daha da ileri gidiyor. Rüstem'in, şehzadenin mührünün benzerini kazdırıp İran Şahı'na onun adına mektup yazdırdığını, şahın cevabını da padişaha sunduğunu anlatıyor. Bu bir iddia, kesin kanıtı yok. Ama Kanuni'nin büyük oğluna şüphesi zaten hep vardı. Üstelik Kanuni'nin babası Yavuz da kendi babasını tahttan indirmişti. Şeyhülislam Ebussuud Efendi'den bir fetva alıyor. Fetva, şehzadenin öldürülmesine izin veriyor. Beş ekimde ordu Aktepe'de konaklıyor. Mustafa da beş bin askeriyle geliyor. Uyarıyorlar: babanın çadırına gitme. Dinlemiyor. Altı ekim, cuma. Otağın kapısında kılıcını ve hançerini teslim ediyor, içeri giriyor. İçeride yedi dilsiz cellat bekliyor. Mustafa kendini savunuyor ama kapıcı Mahmud Ağa'nın kemendiyle öldürülüyor. Otuz sekiz yaşında. Bir söylenceye göre Kanuni olanları perde arkasından izliyor, ama bunun doğruluğu şüpheli. İtalyan kaynaklarına göre naaşı bir İran halısının üzerinde herkese gösteriliyor, sanki şahla anlaşmış bir hainmiş gibi. Ordu öfkeden kaynıyor. Herkes suçu Rüstem Paşa'da buluyor. Kanuni onu hemen görevden alıyor, yerine Kara Ahmed Paşa'yı getiriyor. Olaya bir tarih düşürülüyor: Mekr-i Rüstem, yani Rüstem'in hilesi. Şair Taşlıcalı Yahya, Mustafa için yanık bir ağıt yazıyor. Mustafa Bursa'da, Muradiye'de toprağa veriliyor. Ama iki yıl sonra Rüstem Paşa yeniden sadrazam oluyor. Peki Kanuni bir isyanı mı önledi, yoksa oğlunu bir saray oyununa mı kurban etti? Sen ne düşünüyorsun? Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
+     "shots": [
+      [
+       "klip:00_hook",
+       60
+      ],
+      [
+       "klip:02_mustafa_rides",
+       50
+      ],
+      [
+       "03_manisa_birth",
+       40
+      ],
+      [
+       "10_beloved",
+       50
+      ],
+      [
+       "11_navagero",
+       40
+      ],
+      [
+       "12_old_sultan_gout",
+       40
+      ],
+      [
+       "06_hurrem_kanuni",
+       50
+      ],
+      [
+       "07_hurrem_sons",
+       40
+      ],
+      [
+       "15_rustem",
+       40
+      ],
+      [
+       "05_manisa_governor",
+       40
+      ],
+      [
+       "08_to_amasya",
+       40
+      ],
+      [
+       "klip:17_campaign_prep",
+       40
+      ],
+      [
+       "18_rustem_letter",
+       50
+      ],
+      [
+       "20_seal",
+       40
+      ],
+      [
+       "21_letter_caught",
+       40
+      ],
+      [
+       "19_kanuni_reads",
+       40
+      ],
+      [
+       "22_kanuni_throne",
+       40
+      ],
+      [
+       "23_ebussuud",
+       50
+      ],
+      [
+       "26_mustafa_arrives",
+       50
+      ],
+      [
+       "27_warning",
+       40
+      ],
+      [
+       "klip:28_walk_to_tent",
+       50
+      ],
+      [
+       "29_mute_guard",
+       40
+      ],
+      [
+       "klip:30_closed_tent",
+       50
+      ],
+      [
+       "31_curtain",
+       50
+      ],
+      [
+       "32_army_anger",
+       50
+      ],
+      [
+       "33_rustem_dismissed",
+       50
+      ],
+      [
+       "34_poet_elegy",
+       40
+      ],
+      [
+       "klip:35_bursa_tomb",
+       50
+      ],
+      [
+       "13_rumor_soldiers",
+       40
+      ],
+      [
+       "36_lala_close",
+       50
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "01_camp_eregli": {
+   "hareket": "derin",
+   "efekt": [
+    "duman"
+   ]
+  },
+  "02_mustafa_rides": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "03_manisa_birth": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "04_young_sultan": {
+   "hareket": "sakin"
+  },
+  "05_manisa_governor": {
+   "hareket": "derin"
+  },
+  "06_hurrem_kanuni": {
+   "hareket": "sakin"
+  },
+  "07_hurrem_sons": {
+   "hareket": "sakin"
+  },
+  "08_to_amasya": {
+   "hareket": "takip",
+   "yon": "sol",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "09_amasya": {
+   "hareket": "derin"
+  },
+  "10_beloved": {
+   "hareket": "derin"
+  },
+  "11_navagero": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "12_old_sultan_gout": {
+   "hareket": "sakin"
+  },
+  "13_rumor_soldiers": {
+   "hareket": "sakin",
+   "efekt": [
+    "kivilcim"
+   ]
+  },
+  "14_sipahis": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "15_rustem": {
+   "hareket": "yaklas"
+  },
+  "16_plotters": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "17_campaign_prep": {
+   "hareket": "derin"
+  },
+  "18_rustem_letter": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "19_kanuni_reads": {
+   "hareket": "yaklas"
+  },
+  "20_seal": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "21_letter_caught": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "22_kanuni_throne": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "23_ebussuud": {
+   "hareket": "yaklas"
+  },
+  "24_uskudar_departure": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "25_army_march": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "26_mustafa_arrives": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "27_warning": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "28_walk_to_tent": {
+   "hareket": "derin"
+  },
+  "29_mute_guard": {
+   "hareket": "yaklas"
+  },
+  "30_closed_tent": {
+   "hareket": "yaklas",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "31_curtain": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "32_army_anger": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "33_rustem_dismissed": {
+   "hareket": "sakin"
+  },
+  "34_poet_elegy": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "35_bursa_tomb": {
+   "hareket": "derin"
+  },
+  "36_lala_close": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  }
+ }
+}

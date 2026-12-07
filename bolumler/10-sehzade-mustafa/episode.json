@@ -1,0 +1,488 @@
+{
+ "workdir": "work",
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "output": "cikti/Lala_Anlatiyor_10_Sehzade_Mustafa_1553.mp4",
+ "brand": "LALA ANLATIYOR",
+ "title": "Kanuni Öz Oğlunu Boğdurdu",
+ "subtitle": "Şehzade Mustafa, 1553",
+ "kanca": {
+  "yazi": "KANUNİ ÖZ OĞLUNU BOĞDURDU",
+  "gorsel": "00_hook",
+  "y": 0.7,
+  "punto": 96,
+  "efekt": [
+   "toz"
+  ]
+ },
+ "haritalar": {
+  "sefer": {
+   "baslik": "1553",
+   "altBaslik": "Kanuni'nin İran seferi",
+   "duraklar": [
+    {
+     "ad": "Üsküdar",
+     "lonlat": [
+      29.02,
+      41.02
+     ],
+     "alt": "28 Ağustos 1553"
+    },
+    {
+     "ad": "Konya Ereğlisi",
+     "lonlat": [
+      34.05,
+      37.51
+     ],
+     "alt": "5 Ekim 1553"
+    }
+   ],
+   "hedefYazi": "AKTEPE",
+   "cerceve": [
+    [
+     25.5,
+     35.2
+    ],
+    [
+     38.5,
+     42.8
+    ]
+   ],
+   "baslikYeri": "sag-ust"
+  }
+ },
+ "sections": [
+  {
+   "label": "ÇADIRIN ÖNÜNDE, 1553",
+   "pieces": [
+    {
+     "audio": "p01.wav",
+     "text": "Kanuni öz oğlunu boğdurdu. Bin beş yüz elli üç yılının ekim ayı, Konya Ereğlisi yakınında büyük bir ordugâh. Otuz sekiz yaşında bir şehzade, babasının büyük çadırının önünde duruyor. Kılıcını ve hançerini teslim ediyor. Şehzadenin beş bin kişilik askeri ordugâhın yakınında. Askerler onu seviyor, halk onu seviyor. Pek çok kişi onu bir sonraki padişah olarak görüyor. Adı Şehzade Mustafa. Çadırın içinde onu babası bekliyor: Kanuni Sultan Süleyman. Mustafa o çadırdan sağ çıkmayacak. Peki dünyanın en güçlü padişahı, en sevilen oğlunu neden öldürttü? Beş yüz yıla yakın bir süredir insanlar bu soruyu tartışıyor. Cevap bir sarayda, bir sadrazamda, bir mühürde ve bir fetvada saklı.",
+     "shots": [
+      [
+       "00_hook",
+       140
+      ],
+      [
+       "klip:01_camp_eregli",
+       80
+      ],
+      [
+       "29_mute_guard",
+       70
+      ],
+      [
+       "klip:02_mustafa_rides",
+       80
+      ],
+      [
+       "22_kanuni_throne",
+       70
+      ],
+      [
+       "klip:30_closed_tent",
+       70
+      ],
+      [
+       "16_plotters",
+       60
+      ],
+      [
+       "20_seal",
+       50
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "MANİSA'DAN AMASYA'YA",
+   "pieces": [
+    {
+     "audio": "p02.wav",
+     "text": "Hikâyenin başına dönelim. Mustafa bin beş yüz on beşte Manisa'da doğdu. Annesi Mahidevran, Süleyman'ın şehzadeliğindeki ilk gözdesiydi. Babası Süleyman o yıllarda henüz şehzadeydi ve Manisa'yı yönetiyordu. Süleyman padişah oldu, Mustafa büyüdü. Bin beş yüz otuz dörtte genç şehzade Manisa'ya sancak beyi olarak gönderildi. Mustafa Manisa'da sekiz yıl kaldı ve halkın gözünde iyi bir iz bıraktı. Manisa İstanbul'a yakındı. Padişah ölünce başkente en yakın şehzade, tahta bir adım önde olurdu. Ama sarayda bir güç daha vardı. Süleyman'ın en sevdiği kadın Hürrem Sultan'dı. Hürrem, tarihe Kanuni'nin hem gözdesi hem de nikâhlı eşi olarak geçti. Hürrem'in de oğulları vardı. Bu oğullar Mustafa'nın kardeşleriydi, ama anneleri farklıydı. Bin beş yüz kırk birde Hürrem'in araya girmesiyle Mustafa Manisa'dan alındı ve çok daha uzaktaki Amasya'ya gönderildi. Annesi Mahidevran da onunla gitti. Herkes mesajı anladı: Mustafa başkentten uzaklaştırılmıştı.",
+     "shots": [
+      [
+       "03_manisa_birth",
+       120
+      ],
+      [
+       "04_young_sultan",
+       120
+      ],
+      [
+       "05_manisa_governor",
+       130
+      ],
+      [
+       "06_hurrem_kanuni",
+       110
+      ],
+      [
+       "07_hurrem_sons",
+       120
+      ],
+      [
+       "08_to_amasya",
+       130
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "SEVİLEN ŞEHZADE",
+   "pieces": [
+    {
+     "audio": "p03.wav",
+     "text": "Amasya'da Mustafa'nın ünü daha da büyüdü. Halk onu seviyordu, askerler onu seviyordu. Venedik elçisi Navagero, Mustafa'nın kardeşlerinden çok daha fazla sevildiğini, yeniçerilerin onu tahtta görmek istediğini yazdı. Navagero bir şeye daha şaşırıyordu: bu kadar sevilen Mustafa, babasına karşı hiçbir harekete geçmiyordu. Bu sırada Kanuni yaşlanıyordu. Ayağındaki ağrılı hastalık yüzünden eskisi gibi sefere çıkamıyordu. Orduda bir söylenti dolaştı: padişah yaşlandı, tahtı bırakmalı ve Dimetoka'ya çekilmeli. Taşradaki sipahilerin ve topraksız kalmış köylülerin bir kısmı da padişahtan hoşnut değildi. Gözler Mustafa'ya çevrilmişti. İstanbul'da ise başka bir isim yükseliyordu: Sadrazam Rüstem Paşa. Rüstem bin beş yüz kırk dörtte sadrazam olmuştu ve devletin en güçlü adamlarından biriydi. Rüstem, Hürrem'in kızı Mihrimah Sultan'la evliydi, yani padişahın damadıydı. Osmanlı kaynaklarına göre Hürrem ve Rüstem aynı taraftaydı ve Mustafa'nın tahta çıkmasını istemiyorlardı.",
+     "shots": [
+      [
+       "klip:09_amasya",
+       100
+      ],
+      [
+       "10_beloved",
+       130
+      ],
+      [
+       "11_navagero",
+       120
+      ],
+      [
+       "12_old_sultan_gout",
+       120
+      ],
+      [
+       "13_rumor_soldiers",
+       110
+      ],
+      [
+       "14_sipahis",
+       110
+      ],
+      [
+       "15_rustem",
+       120
+      ],
+      [
+       "16_plotters",
+       110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "MÜHÜR VE FETVA",
+   "pieces": [
+    {
+     "audio": "p04.wav",
+     "text": "Bin beş yüz elli üç. İran'a büyük bir sefer hazırlanıyordu. Sadrazam Rüstem Paşa sefer için Anadolu'ya gönderildi. Kısa süre sonra Rüstem'den padişaha bir haber geldi: Mustafa tahtı ele geçirmeye hazırlanıyordu. Bu haber padişahın en büyük korkusuna dokunuyordu. Kanuni'nin dedesi İkinci Bayezid, kendi oğlu Yavuz Sultan Selim tarafından tahttan indirilmişti. Yavuz, Kanuni'nin babasıydı. Kanuni bu hikâyeyi çok iyi biliyordu. Bazı kaynaklar daha ağır bir iddia da anlatır. Buna göre Rüstem Paşa, şehzadenin mührünün bir benzerini kazdırdı. Bu mühürle Mustafa adına İran Şahı Tahmasb'a bir mektup yazıldı. Şahın cevabı yolda yakalandı ve padişaha sunuldu. Sanki Mustafa, babasının en büyük düşmanıyla anlaşmıştı. Bunun bir iddia olduğunu unutmamak gerek. Ama Kanuni'nin büyük oğluna olan şüphesi zaten hiç dinmemişti. Padişah seferin başına kendisi geçmeye karar verdi. Şeyhülislam Ebussuud Efendi'den de bir fetva aldı. Fetva, şehzadenin öldürülmesine izin veriyordu. Böylece padişahın kararı dinî bir dayanak da kazanmıştı.",
+     "shots": [
+      [
+       "klip:17_campaign_prep",
+       110
+      ],
+      [
+       "18_rustem_letter",
+       120
+      ],
+      [
+       "19_kanuni_reads",
+       130
+      ],
+      [
+       "22_kanuni_throne",
+       130
+      ],
+      [
+       "20_seal",
+       130
+      ],
+      [
+       "21_letter_caught",
+       130
+      ],
+      [
+       "23_ebussuud",
+       150
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "OTAĞ, 6 EKİM",
+   "pieces": [
+    {
+     "audio": "p05.wav",
+     "text": "Yirmi sekiz ağustosta ordu Üsküdar'dan yola çıktı. Beş ekimde Konya Ereğlisi yakınındaki Aktepe'de konakladı. Ordu oradan İran'a doğru yoluna devam edecekti. Aynı gün Mustafa da beş bin kişilik askeriyle oraya geldi. Etrafındakiler onu uyardı: babanın çadırına gitme. Mustafa dinlemedi. Altı ekim bin beş yüz elli üç, cuma. Mustafa, padişahın büyük çadırına, otağa doğru yürüdü. Kapıda bir çavuş onu durdurdu. Şehzade kılıcını ve hançerini teslim etti, içeri girdi. İçeride onu yedi dilsiz cellat bekliyordu. Dilsizler, sarayda konuşamayan ve işaretle anlaşan muhafızlardı. Mustafa kendini savunmaya çalıştı ama kurtulamadı. Kapıcılardan Mahmud Ağa'nın kemendiyle öldürüldü. Otuz sekiz yaşındaydı. İtalyan kaynaklarına göre naaşı bir İran halısının üzerine konup herkese gösterildi. Mesaj açıktı: şehzade, şahla anlaşmış bir haindi. Bir söylenceye göre Kanuni olanları bir perdenin arkasından izledi. Ama bu anlatımın doğruluğu şüpheli.",
+     "shots": [
+      [
+       "klip:24_uskudar_departure",
+       110
+      ],
+      [
+       "harita:sefer",
+       130
+      ],
+      [
+       "klip:25_army_march",
+       90
+      ],
+      [
+       "26_mustafa_arrives",
+       120
+      ],
+      [
+       "27_warning",
+       120
+      ],
+      [
+       "klip:28_walk_to_tent",
+       120
+      ],
+      [
+       "klip:00_hook",
+       100
+      ],
+      [
+       "29_mute_guard",
+       110
+      ],
+      [
+       "klip:30_closed_tent",
+       120
+      ],
+      [
+       "31_curtain",
+       110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "MEKR-İ RÜSTEM",
+   "pieces": [
+    {
+     "audio": "p06.wav",
+     "text": "Haber yayılınca orduda ve halkta büyük bir öfke koptu. Suç Rüstem Paşa'ya yüklendi. Kanuni, Rüstem'i hemen sadrazamlıktan aldı, yerine Kara Ahmed Paşa'yı getirdi. Kanuni ise seferine devam etti ve İran'a yürüdü. Olaya bir tarih düşürüldü: Mekr-i Rüstem, yani Rüstem'in hilesi. Bu iki kelimenin harfleri olayın yılını veriyordu. Şair Taşlıcalı Yahya, Mustafa için yanık bir ağıt yazdı, başka şairler de aynı öfkeyi dile getirdi. Bir yıl sonra Rumeli'de kendini Mustafa diye tanıtan biri ortaya çıktı ve bir ayaklanma başlattı. Tarih ona Düzme Mustafa diyor. Mustafa'nın küçük oğlu Mehmed de kısa süre sonra öldürüldü. Mustafa'nın cenaze namazı Ereğli'de kılındı. Naaşı Bursa'ya götürüldü ve Muradiye'ye gömüldü. Ama hikâye burada bitmedi. İki yıl sonra, bin beş yüz elli beşte, Kara Ahmed Paşa Hürrem ve Mihrimah'ın gayretiyle görevden alındı ve öldürüldü. Rüstem Paşa yeniden sadrazam oldu. Mustafa'nın türbesi ise ancak kardeşi Selim padişah olunca yapıldı. Tarihçilere göre yalnızca saray entrikası her şeyi açıklamaz; Mustafa'nın etrafında toplanan askerler ve sipahiler de yaşlı padişahı korkutuyordu. Peki Kanuni bir isyanı mı önledi, yoksa oğlunu bir saray oyununa mı kurban etti? Böyle hikâyeler için abone ol.",
+     "shots": [
+      [
+       "32_army_anger",
+       130
+      ],
+      [
+       "33_rustem_dismissed",
+       150
+      ],
+      [
+       "34_poet_elegy",
+       150
+      ],
+      [
+       "klip:35_bursa_tomb",
+       140
+      ],
+      [
+       "16_plotters",
+       120
+      ],
+      [
+       "15_rustem",
+       100
+      ],
+      [
+       "klip:02_mustafa_rides",
+       120
+      ],
+      [
+       "36_lala_close",
+       100
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "01_camp_eregli": {
+   "hareket": "derin",
+   "efekt": [
+    "duman"
+   ]
+  },
+  "02_mustafa_rides": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "03_manisa_birth": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "04_young_sultan": {
+   "hareket": "sakin"
+  },
+  "05_manisa_governor": {
+   "hareket": "derin"
+  },
+  "06_hurrem_kanuni": {
+   "hareket": "sakin"
+  },
+  "07_hurrem_sons": {
+   "hareket": "sakin"
+  },
+  "08_to_amasya": {
+   "hareket": "takip",
+   "yon": "sol",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "09_amasya": {
+   "hareket": "derin"
+  },
+  "10_beloved": {
+   "hareket": "derin"
+  },
+  "11_navagero": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "12_old_sultan_gout": {
+   "hareket": "sakin"
+  },
+  "13_rumor_soldiers": {
+   "hareket": "sakin",
+   "efekt": [
+    "kivilcim"
+   ]
+  },
+  "14_sipahis": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "15_rustem": {
+   "hareket": "yaklas"
+  },
+  "16_plotters": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "17_campaign_prep": {
+   "hareket": "derin"
+  },
+  "18_rustem_letter": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "19_kanuni_reads": {
+   "hareket": "yaklas"
+  },
+  "20_seal": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "21_letter_caught": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "22_kanuni_throne": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "23_ebussuud": {
+   "hareket": "yaklas"
+  },
+  "24_uskudar_departure": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "25_army_march": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "26_mustafa_arrives": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "27_warning": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "28_walk_to_tent": {
+   "hareket": "derin"
+  },
+  "29_mute_guard": {
+   "hareket": "yaklas"
+  },
+  "30_closed_tent": {
+   "hareket": "yaklas",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "31_curtain": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "32_army_anger": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "33_rustem_dismissed": {
+   "hareket": "sakin"
+  },
+  "34_poet_elegy": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "35_bursa_tomb": {
+   "hareket": "derin"
+  },
+  "36_lala_close": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  }
+ },
+ "klipler_not": "klip:<ad> çekimleri klipler/<ad>.mp4 dosyasını oynatır (Google Flow Veo 3.1 Lite, 7 Aralık 2026, ayrıntı klipler/README.md). Klip yoksa ya da beğenilmezse çekim adındaki 'klip:' önekini sil, aynı adlı görsel kullanılır."
+}
