@@ -40,12 +40,12 @@
    "hedefYazi": "AKTEPE",
    "cerceve": [
     [
-     25.5,
-     35.2
+     24.5,
+     33.6
     ],
     [
-     38.5,
-     42.8
+     39.5,
+     42.6
     ]
    ],
    "baslikYeri": "sag-ust"
@@ -182,31 +182,39 @@
      "shots": [
       [
        "klip:17_campaign_prep",
-       110
+       60
       ],
       [
        "18_rustem_letter",
-       120
+       108
       ],
       [
        "19_kanuni_reads",
-       130
+       95
       ],
       [
        "22_kanuni_throne",
-       130
+       164
       ],
       [
        "20_seal",
-       130
+       179
       ],
       [
        "21_letter_caught",
-       130
+       107
+      ],
+      [
+       "15_rustem",
+       105
+      ],
+      [
+       "klip:25_army_march",
+       52
       ],
       [
        "23_ebussuud",
-       150
+       155
       ]
      ]
     }
@@ -221,43 +229,43 @@
      "shots": [
       [
        "klip:24_uskudar_departure",
-       110
+       51
       ],
       [
        "harita:sefer",
-       130
-      ],
-      [
-       "klip:25_army_march",
-       90
+       107
       ],
       [
        "26_mustafa_arrives",
-       120
+       59
       ],
       [
        "27_warning",
-       120
+       70
       ],
       [
        "klip:28_walk_to_tent",
-       120
+       92
       ],
       [
        "klip:00_hook",
-       100
+       87
       ],
       [
        "29_mute_guard",
-       110
+       108
       ],
       [
        "klip:30_closed_tent",
-       120
+       124
+      ],
+      [
+       "22_kanuni_throne",
+       135
       ],
       [
        "31_curtain",
-       110
+       103
       ]
      ]
     }
