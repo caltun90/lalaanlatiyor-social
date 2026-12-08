@@ -101,5 +101,12 @@
     "kisa_yt_post": "YouTube API ile doğrudan: o7W-pFiWJw0",
     "kisa_tiktok_post": "6b166c8067d1011b3b3a1792",
     "instagram_post": "Buffer 6b166c81d51de05ba6697c3d (Reels, videos/2026-12-07-sehzade-mustafa-kisa-b-ig.mp4, 7 Aralık 20:00)"
+  },
+  {
+    "no": 11,
+    "slug": "kosem-sultan",
+    "baslik": "Kösem Sultan, 1651",
+    "durum": "senaryo",
+    "notlar": "Konu sırasında sıradaki bölüm (KIT.md bölüm 2, 3. sıra). Senaryo ve görsel henüz yok; stok oturumunda hazırlanacak. Kancadaki her kelime TDV ile doğrulanır; başlık ve kapakta boğ- fiili kullanılmaz (ANALIZ.md 7-13 Aralık). stok bildirildi 2026-12-08. 8 Aralık 2026 etiket kontrolü: kanaldaki 12 videonun hiçbirinde containsSyntheticMedia yok; belirteç kapsamı hâlâ youtube.upload ve youtube.readonly, videos.update 403 insufficientPermissions (o7W-pFiWJw0, bir kez)."
   }
 ]
