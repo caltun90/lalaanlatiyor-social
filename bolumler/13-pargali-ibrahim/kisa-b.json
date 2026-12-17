@@ -1,0 +1,237 @@
+{
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "brand": "LALA ANLATIYOR",
+ "title": "Kanuni En Yakın Dostunu Boğdurdu",
+ "subtitle": "",
+ "size": [
+  1080,
+  1920
+ ],
+ "layout": "dikey",
+ "workdir": "work_b",
+ "output": "../../videos/2026-12-19-pargali-ibrahim-kisa-b.mp4",
+ "kanca": {
+  "yazi": "İFTARA ÇAĞRILDI, SABAHI GÖRMEDİ",
+  "gorsel": "25_invitation",
+  "punto": 92,
+  "efekt": [
+   "mum"
+  ]
+ },
+ "sections": [
+  {
+   "label": "",
+   "pieces": [
+    {
+     "audio": "kb.wav",
+     "text": "Padişah dostunu iftara çağırdı, sabah o yoktu. Bin beş yüz otuz altı. Sadrazam Pargalı İbrahim Paşa, Kanuni Sultan Süleyman'ın gençlik arkadaşı ve devletin ikinci adamı. Kanuni onu saraydan alıp doğrudan sadrazam yapmış, ona Atmeydanı'nda bir saray yaptırmıştı. Ama İbrahim güçlendikçe düşmanları da çoğaldı. İran seferinde serasker sultan unvanını kullandı. Bağdat'ta seferin hazine sorumlusu İskender Çelebi'yi idam ettirdi. Sarayda öfke büyüdü. Bir ramazan akşamı Kanuni, İbrahim'i iftara çağırdı. İbrahim her zamanki gibi geldi ve sarayda kaldı. O gece boğularak öldürüldü. Tarih ona önce Makbul, sonra Maktul dedi. Sevilen İbrahim, öldürülen İbrahim oldu. Peki suçlu kimdi? Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
+     "shots": [
+      [
+       "25_invitation",
+       60
+      ],
+      [
+       "00_hook",
+       45
+      ],
+      [
+       "02_friends_walk",
+       40
+      ],
+      [
+       "08_grand_vizier",
+       40
+      ],
+      [
+       "10_ibrahim_palace",
+       35
+      ],
+      [
+       "17_serasker_sultan",
+       40
+      ],
+      [
+       "20_iskender",
+       40
+      ],
+      [
+       "22_court_anger",
+       35
+      ],
+      [
+       "26_ibrahim_arrives",
+       40
+      ],
+      [
+       "28_mute_guards",
+       40
+      ],
+      [
+       "29_closed_door",
+       40
+      ],
+      [
+       "34_two_names",
+       45
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "01_iftar_table": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "02_friends_walk": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "03_parga": {
+   "hareket": "derin"
+  },
+  "04_boy_istanbul": {
+   "hareket": "derin"
+  },
+  "05_manisa_friends": {
+   "hareket": "sakin"
+  },
+  "06_reading": {
+   "hareket": "yaklas"
+  },
+  "07_accession_1520": {
+   "hareket": "sakin"
+  },
+  "08_grand_vizier": {
+   "hareket": "yaklas"
+  },
+  "09_old_pashas": {
+   "hareket": "sakin"
+  },
+  "10_ibrahim_palace": {
+   "hareket": "derin"
+  },
+  "11_ambassadors": {
+   "hareket": "sakin"
+  },
+  "12_army_orders": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "13_hurrem": {
+   "hareket": "yaklas"
+  },
+  "14_hurrem_kanuni": {
+   "hareket": "sakin"
+  },
+  "15_mustafa_ibrahim": {
+   "hareket": "sakin"
+  },
+  "16_campaign_march": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "17_serasker_sultan": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "18_tabriz": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "19_baghdad": {
+   "hareket": "derin"
+  },
+  "20_iskender": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "21_iskender_sad": {
+   "hareket": "yaklas"
+  },
+  "22_court_anger": {
+   "hareket": "sakin"
+  },
+  "23_complaints": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "24_wall_between": {
+   "hareket": "derin"
+  },
+  "25_invitation": {
+   "hareket": "sakin"
+  },
+  "26_ibrahim_arrives": {
+   "hareket": "takip",
+   "yon": "sol",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "27_sultan_alone": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "28_mute_guards": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "29_closed_door": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "30_dawn_topkapi": {
+   "hareket": "derin"
+  },
+  "31_coffin_galata": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "32_galata_grave": {
+   "hareket": "derin"
+  },
+  "33_ibrahim_palace_today": {
+   "hareket": "derin"
+  },
+  "34_two_names": {
+   "hareket": "sakin"
+  },
+  "35_lala_close": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  }
+ }
+}
