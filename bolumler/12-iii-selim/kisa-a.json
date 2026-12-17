@@ -1,0 +1,284 @@
+{
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "brand": "LALA ANLATIYOR",
+ "title": "Padişahı Kurtarıcılar Gelmeden Boğdular",
+ "subtitle": "",
+ "size": [
+  1080,
+  1920
+ ],
+ "layout": "dikey",
+ "workdir": "work_a",
+ "output": "../../videos/2026-12-18-iii-selim-kisa-a.mp4",
+ "kanca": {
+  "yazi": "KURTARICILAR GEÇ KALDI",
+  "gorsel": "00_hook",
+  "punto": 100,
+  "efekt": [
+   "toz"
+  ],
+  "duraklama": 2
+ },
+ "sections": [
+  {
+   "label": "",
+   "pieces": [
+    {
+     "audio": "ka.wav",
+     "text": "Kurtarıcılar geldi, padişah çoktan ölmüştü. Peki nasıl? Bin sekiz yüz sekiz, Topkapı Sarayı. Binlerce askerin başında Alemdar Mustafa Paşa sarayın kapılarını zorluyor. Amacı içeride kilitli tutulan eski padişah Üçüncü Selim'i kurtarmak. Selim farklı bir padişahtı. Tambur çalıyor, yüzden fazla eser besteliyordu. Ama asıl derdi geri kalan orduydu. Avrupa usulünde yeni bir ordu kurdu: Nizam-ı Cedid. Bu yenilik yeniçerileri öfkelendirdi. Bin sekiz yüz yedide Kabakçı Mustafa isyanı çıktı. Asiler yeni orduyu savunanların öldürülmesini istedi. Selim yeni ordusunu kaldırdı, ama yetmedi. Tahtı amcasının oğlu Dördüncü Mustafa'ya bırakmak zorunda kaldı ve sarayın kapalı bir dairesine kapatıldı. Selim'i sevenler Tuna kıyısındaki Rusçuk'ta toplandı. Alemdar Mustafa Paşa askerleriyle İstanbul'a yürüdü. Amaç Selim'i yeniden tahta çıkarmaktı. Ama saraydaki Dördüncü Mustafa bunu duydu ve paniğe kapıldı. Hanedanda ondan başka yalnızca iki erkek vardı: Selim ve küçük kardeşi Mahmud. Kaynaklara göre Mustafa ikisinin de öldürülmesini emretti. Saray adamları Selim'in dairesine girdi. Selim uzun süre direndi ama öldürüldü. Alemdar'ın askerleri kapıyı kırdığında onun cansız bedeniyle karşılaştı. Mahmud ise anlatılanlara göre çatıya çıkarak kurtuldu ve bir saat sonra padişah ilan edildi. Peki Selim yenilikleri yüzünden mi öldü, yoksa geç kalan kurtarıcılar yüzünden mi? Sen ne düşünüyorsun, yorumlara yaz. Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
+     "shots": [
+      [
+       "00_hook",
+       60
+      ],
+      [
+       "01_army_at_gate",
+       40
+      ],
+      [
+       "02_doors_forced",
+       40
+      ],
+      [
+       "04_selim_music",
+       45
+      ],
+      [
+       "06_nizam_cedid",
+       45
+      ],
+      [
+       "07_janissaries_angry",
+       40
+      ],
+      [
+       "08_yamak_revolt",
+       45
+      ],
+      [
+       "09_rebel_list",
+       35
+      ],
+      [
+       "11_selim_abdicates",
+       45
+      ],
+      [
+       "12_kafes",
+       40
+      ],
+      [
+       "15_ruscuk_council",
+       40
+      ],
+      [
+       "16_alemdar_march",
+       40
+      ],
+      [
+       "20_mustafa_panic",
+       45
+      ],
+      [
+       "21_two_princes",
+       40
+      ],
+      [
+       "22_men_corridor",
+       40
+      ],
+      [
+       "23_selim_stands",
+       40
+      ],
+      [
+       "27_gate_broken",
+       35
+      ],
+      [
+       "28_alemdar_grief",
+       45
+      ],
+      [
+       "26_mahmud_roof",
+       40
+      ],
+      [
+       "30_mahmud_accession",
+       40
+      ],
+      [
+       "34_selim_dream",
+       40
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "01_army_at_gate": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "02_doors_forced": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "03_selim_young": {
+   "hareket": "sakin"
+  },
+  "04_selim_music": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "05_old_army": {
+   "hareket": "derin"
+  },
+  "06_nizam_cedid": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "07_janissaries_angry": {
+   "hareket": "sakin",
+   "efekt": [
+    "kivilcim"
+   ]
+  },
+  "08_yamak_revolt": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "09_rebel_list": {
+   "hareket": "yaklas"
+  },
+  "10_selim_worried": {
+   "hareket": "yaklas",
+   "efekt": [
+    "duman"
+   ]
+  },
+  "11_selim_abdicates": {
+   "hareket": "sakin"
+  },
+  "12_kafes": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "13_doctor_refuses": {
+   "hareket": "sakin"
+  },
+  "14_ruscuk": {
+   "hareket": "derin"
+  },
+  "15_ruscuk_council": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "16_alemdar_march": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "17_davutpasa": {
+   "hareket": "derin"
+  },
+  "18_mustafa_suspicious": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "19_dawn_march": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "20_mustafa_panic": {
+   "hareket": "sarsinti"
+  },
+  "21_two_princes": {
+   "hareket": "sakin"
+  },
+  "22_men_corridor": {
+   "hareket": "takip",
+   "yon": "sol",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "23_selim_stands": {
+   "hareket": "yaklas"
+  },
+  "24_closed_door": {
+   "hareket": "yaklas"
+  },
+  "25_cevri": {
+   "hareket": "sakin"
+  },
+  "26_mahmud_roof": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "27_gate_broken": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "28_alemdar_grief": {
+   "hareket": "yaklas"
+  },
+  "29_mahmud_found": {
+   "hareket": "sakin"
+  },
+  "30_mahmud_accession": {
+   "hareket": "sakin"
+  },
+  "31_mustafa_alone": {
+   "hareket": "yaklas"
+  },
+  "32_funeral": {
+   "hareket": "takip",
+   "yon": "sol"
+  },
+  "33_laleli_tomb": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "34_selim_dream": {
+   "hareket": "derin"
+  },
+  "35_lala_close": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  }
+ }
+}

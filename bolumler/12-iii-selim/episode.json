@@ -1,0 +1,463 @@
+{
+ "workdir": "work",
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "output": "cikti/Lala_Anlatiyor_12_III_Selim_1808.mp4",
+ "brand": "LALA ANLATIYOR",
+ "title": "Padişahı Kurtarıcılar Gelmeden Boğdular",
+ "subtitle": "III. Selim, 1808",
+ "kanca": {
+  "yazi": "KURTARICILAR GEÇ KALDI",
+  "gorsel": "00_hook",
+  "y": 0.7,
+  "punto": 96,
+  "efekt": [
+   "toz"
+  ],
+  "duraklama": 2
+ },
+ "haritalar": {
+  "alemdar": {
+   "baslik": "1808",
+   "altBaslik": "Alemdar'ın İstanbul yürüyüşü",
+   "duraklar": [
+    {
+     "ad": "Rusçuk",
+     "lonlat": [
+      25.97,
+      43.85
+     ],
+     "alt": "Haziran 1808"
+    },
+    {
+     "ad": "Edirne",
+     "lonlat": [
+      26.56,
+      41.68
+     ],
+     "alt": ""
+    },
+    {
+     "ad": "İstanbul",
+     "lonlat": [
+      28.98,
+      41.01
+     ],
+     "alt": "Temmuz 1808"
+    }
+   ],
+   "hedefYazi": "TOPKAPI",
+   "cerceve": [
+    [
+     22.5,
+     39.5
+    ],
+    [
+     31.5,
+     45.2
+    ]
+   ],
+   "baslikYeri": "sag-ust"
+  }
+ },
+ "sections": [
+  {
+   "label": "TOPKAPI'NIN KAPISI, 1808",
+   "pieces": [
+    {
+     "audio": "p01.wav",
+     "text": "Kurtarıcılar geldi, padişah çoktan ölmüştü. Bin sekiz yüz sekiz yılının temmuz ayı, Topkapı Sarayı. Binlerce askerin başında bir paşa sarayın kapılarını zorluyor. Amacı içeride kilitli tutulan eski padişahı kurtarmak ve onu yeniden tahta çıkarmak. Askerler kapıları kırıp içeri giriyor. Ama karşılarına çıkan manzara herkesi donduruyor. Kurtarmaya geldikleri padişah, Üçüncü Selim, cansız yatıyor. Peki Osmanlı'nın en yenilikçi padişahlarından biri nasıl tahtını kaybetti? Onu kim öldürttü? Ve kurtarıcılar neden birkaç dakika geç kaldı?",
+     "shots": [
+      [
+       "00_hook",
+       140
+      ],
+      [
+       "01_army_at_gate",
+       90
+      ],
+      [
+       "02_doors_forced",
+       90
+      ],
+      [
+       "27_gate_broken",
+       80
+      ],
+      [
+       "28_alemdar_grief",
+       90
+      ],
+      [
+       "03_selim_young",
+       60
+      ],
+      [
+       "24_closed_door",
+       60
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "YENİ DÜZEN",
+   "pieces": [
+    {
+     "audio": "p02.wav",
+     "text": "Hikâyenin başına dönelim. Selim bin yedi yüz altmış birde doğdu. Babası Sultan Üçüncü Mustafa'ydı. Bin yedi yüz seksen dokuzda yirmi sekiz yaşında tahta çıktı. Selim farklı bir padişahtı. Müziği çok seviyordu. Tambur çalıyor, şiirler yazıyor, yüzden fazla eser besteliyordu. Ama asıl derdi devletti. Osmanlı ordusu savaşlarda geri kalıyordu. Selim Avrupa usulünde yeni bir ordu kurdu. Adı Nizam-ı Cedid'di, yani yeni düzen. Bu ordu için yeni bir hazine de açtı. Ama bu değişiklikler herkesi mutlu etmedi. Eski düzenden çıkarı olanlar, özellikle yeniçeriler, yeni orduyu kendilerine tehdit olarak gördü.",
+     "shots": [
+      [
+       "03_selim_young",
+       100
+      ],
+      [
+       "04_selim_music",
+       120
+      ],
+      [
+       "34_selim_dream",
+       80
+      ],
+      [
+       "05_old_army",
+       90
+      ],
+      [
+       "06_nizam_cedid",
+       120
+      ],
+      [
+       "07_janissaries_angry",
+       100
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "KABAKÇI İSYANI",
+   "pieces": [
+    {
+     "audio": "p03.wav",
+     "text": "Bin sekiz yüz yedi yılının mayıs ayında İstanbul Boğazı'ndaki yamak askerleri ayaklandı. Başlarında Kabakçı Mustafa adında biri vardı. İsyan dört gün içinde büyüdü. Asiler bir liste getirdi. Listede Nizam-ı Cedid'i savunan devlet adamlarının isimleri vardı ve bu kişilerin öldürülmesini istiyorlardı. Selim geri adım attı. Yeni ordusunu kaldırdı, listede adı geçenlerin çoğunu teslim etti. Ama bu da yetmedi. Sonunda tahtı amcasının oğlu Dördüncü Mustafa'ya bıraktı. Selim, padişah olmadan önce yıllarını geçirdiği kapalı daireye geri gönderildi. Anlatılanlara göre yeni padişah onu zehirletmek bile istedi, ama görevlendirdiği doktor bunu reddetti.",
+     "shots": [
+      [
+       "08_yamak_revolt",
+       110
+      ],
+      [
+       "09_rebel_list",
+       110
+      ],
+      [
+       "10_selim_worried",
+       100
+      ],
+      [
+       "11_selim_abdicates",
+       120
+      ],
+      [
+       "12_kafes",
+       100
+      ],
+      [
+       "13_doctor_refuses",
+       100
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "RUSÇUK DOSTLARI",
+   "pieces": [
+    {
+     "audio": "p04.wav",
+     "text": "Selim'in yanlıları ise pes etmedi. İsyandan kaçanlar Tuna kıyısındaki Rusçuk'ta toplandı. Orada güçlü bir yerel yönetici vardı: Alemdar Mustafa Paşa. Selim'i seven bu grup tarihe Rusçuk yaranı, yani Rusçuk dostları olarak geçti. Plan basitti. Alemdar askerleriyle İstanbul'a gelecek ve Selim'i yeniden tahta çıkaracaktı. Bin sekiz yüz sekiz yazında Alemdar binlerce askerle yola çıktı ve İstanbul önlerine geldi. Dördüncü Mustafa onu karşıladı. Bir süre herkes birbirini tarttı. Ama sonunda niyet anlaşıldı. Yirmi sekiz temmuz sabahı Alemdar harekete geçti, şehrin önemli yerlerini tuttu ve Topkapı Sarayı'na yürüdü.",
+     "shots": [
+      [
+       "14_ruscuk",
+       80
+      ],
+      [
+       "15_ruscuk_council",
+       110
+      ],
+      [
+       "harita:alemdar",
+       110
+      ],
+      [
+       "16_alemdar_march",
+       90
+      ],
+      [
+       "17_davutpasa",
+       100
+      ],
+      [
+       "18_mustafa_suspicious",
+       80
+      ],
+      [
+       "19_dawn_march",
+       90
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "SARAYDA EMİR",
+   "pieces": [
+    {
+     "audio": "p05.wav",
+     "text": "Sarayın içinde Dördüncü Mustafa paniğe kapıldı. Hanedanda kendisinden başka iki erkek kalmıştı. Biri Selim, öbürü kendi küçük kardeşi Şehzade Mahmud. Onlar ölürse Alemdar'ın tahta çıkaracağı kimse kalmayacaktı. Kaynaklara göre Mustafa ikisinin de öldürülmesini emretti. Bir grup saray adamı Selim'in dairesine girdi. Selim kendini savundu, uzun bir boğuşma oldu. Kaynaklara göre bir silahla vuruldu, ardından bir kementle boğuldu. Alemdar'ın askerleri sarayın kapısını kırdığında Selim'in cansız bedeni Arz Odası'nın önünde bir şiltenin üstündeydi. Kurtarıcılar gelmişti, ama çok geç.",
+     "shots": [
+      [
+       "20_mustafa_panic",
+       100
+      ],
+      [
+       "21_two_princes",
+       100
+      ],
+      [
+       "22_men_corridor",
+       90
+      ],
+      [
+       "23_selim_stands",
+       100
+      ],
+      [
+       "24_closed_door",
+       90
+      ],
+      [
+       "27_gate_broken",
+       70
+      ],
+      [
+       "28_alemdar_grief",
+       110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "İKİNCİ MAHMUD",
+   "pieces": [
+    {
+     "audio": "p06.wav",
+     "text": "Peki ya Şehzade Mahmud? Saray adamları onu da aradı. Anlatılanlara göre hizmetindeki Cevri Kalfa adamları oyaladı ve Mahmud çatıya çıkarak saklandı. Saray ele geçirildikten yaklaşık bir saat sonra Mahmud yeni padişah ilan edildi. Tarihe İkinci Mahmud olarak geçti ve yıllar sonra Selim'in yarım kalan yenilik işlerini sürdürdü. Alemdar Mustafa Paşa sadrazam oldu. Selim ertesi gün büyük bir törenle Laleli'de babasının yaptırdığı caminin türbesine gömüldü. Kırk altı yaşındaydı. Peki Selim yenilikleri yüzünden mi öldü, yoksa yanlış zamanda gelen bir kurtarma yüzünden mi? Böyle hikâyeler için abone ol.",
+     "shots": [
+      [
+       "25_cevri",
+       90
+      ],
+      [
+       "26_mahmud_roof",
+       100
+      ],
+      [
+       "29_mahmud_found",
+       70
+      ],
+      [
+       "30_mahmud_accession",
+       100
+      ],
+      [
+       "31_mustafa_alone",
+       60
+      ],
+      [
+       "32_funeral",
+       90
+      ],
+      [
+       "33_laleli_tomb",
+       90
+      ],
+      [
+       "34_selim_dream",
+       70
+      ],
+      [
+       "35_lala_close",
+       60
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "01_army_at_gate": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "02_doors_forced": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "03_selim_young": {
+   "hareket": "sakin"
+  },
+  "04_selim_music": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "05_old_army": {
+   "hareket": "derin"
+  },
+  "06_nizam_cedid": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "07_janissaries_angry": {
+   "hareket": "sakin",
+   "efekt": [
+    "kivilcim"
+   ]
+  },
+  "08_yamak_revolt": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "09_rebel_list": {
+   "hareket": "yaklas"
+  },
+  "10_selim_worried": {
+   "hareket": "yaklas",
+   "efekt": [
+    "duman"
+   ]
+  },
+  "11_selim_abdicates": {
+   "hareket": "sakin"
+  },
+  "12_kafes": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "13_doctor_refuses": {
+   "hareket": "sakin"
+  },
+  "14_ruscuk": {
+   "hareket": "derin"
+  },
+  "15_ruscuk_council": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "16_alemdar_march": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "17_davutpasa": {
+   "hareket": "derin"
+  },
+  "18_mustafa_suspicious": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "19_dawn_march": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "20_mustafa_panic": {
+   "hareket": "sarsinti"
+  },
+  "21_two_princes": {
+   "hareket": "sakin"
+  },
+  "22_men_corridor": {
+   "hareket": "takip",
+   "yon": "sol",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "23_selim_stands": {
+   "hareket": "yaklas"
+  },
+  "24_closed_door": {
+   "hareket": "yaklas"
+  },
+  "25_cevri": {
+   "hareket": "sakin"
+  },
+  "26_mahmud_roof": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "27_gate_broken": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "28_alemdar_grief": {
+   "hareket": "yaklas"
+  },
+  "29_mahmud_found": {
+   "hareket": "sakin"
+  },
+  "30_mahmud_accession": {
+   "hareket": "sakin"
+  },
+  "31_mustafa_alone": {
+   "hareket": "yaklas"
+  },
+  "32_funeral": {
+   "hareket": "takip",
+   "yon": "sol"
+  },
+  "33_laleli_tomb": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "34_selim_dream": {
+   "hareket": "derin"
+  },
+  "35_lala_close": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  }
+ }
+}
