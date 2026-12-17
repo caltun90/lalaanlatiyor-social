@@ -1,0 +1,262 @@
+{
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "brand": "LALA ANLATIYOR",
+ "title": "Osmanlı'nın En Güçlü Kadını Öldürüldü",
+ "subtitle": "",
+ "size": [
+  1080,
+  1920
+ ],
+ "layout": "dikey",
+ "workdir": "work_b",
+ "output": "../../videos/2026-12-17-kosem-sultan-kisa-b.mp4",
+ "kanca": {
+  "yazi": "SULTAN DOLAPTA YAKALANDI",
+  "gorsel": "32_kosem_hides",
+  "punto": 100,
+  "efekt": [
+   "mum"
+  ]
+ },
+ "sections": [
+  {
+   "label": "",
+   "pieces": [
+    {
+     "audio": "kb.wav",
+     "text": "Sultan dolapta saklanırken bulundu. Bin altı yüz elli bir, Topkapı Sarayı. Altmış iki yaşındaki Kösem Sultan, Osmanlı'nın en güçlü kadını. İki padişahın annesi. Otuz yıla yakın devleti perde arkasından yönetti. Şimdi de dokuz yaşındaki torunu Dördüncü Mehmed'in adına yönetiyor. Ama küçük padişahın annesi Turhan Sultan bu duruma razı değil. Turhan yıllar önce Kösem'e hediye olarak gönderilen genç bir cariyeydi. Şimdi oğlu padişah ve yetkinin kendisinde olmasını istiyor. Saray ikiye bölünmüş. Kösem'in yanında yeniçeri ağaları, Turhan'ın yanında harem ağaları. Kaynaklara göre Kösem, küçük Mehmed'i tahttan indirip yerine başka bir torununu geçirmek istedi. Mehmed'e zehirli bir şerbet içirilecekti. Ama bir saray kadını planı duydu ve her şeyi Turhan'a anlattı. Turhan beklemedi. Bir ramazan gecesi Uzun Süleyman Ağa ve adamları ellerinde fenerlerle Kösem'in dairesine girdi. Odaları tek tek aradılar. Sonunda onu bir elbise dolabının içinde buldular. Anlatılanlara göre perde ipiyle boğuldu. Sabah olduğunda Osmanlı'nın en güçlü kadını yoktu. Kocası Birinci Ahmed'in yanına gömüldü. Turhan ise otuz yılı aşkın bir süre sarayın hâkimi oldu. Peki Turhan oğlunu mu korudu, yoksa rakibinden mi kurtuldu? Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
+     "shots": [
+      [
+       "klip:32_kosem_hides",
+       60
+      ],
+      [
+       "03_kosem_portrait",
+       40
+      ],
+      [
+       "klip:18_child_mehmed_throne",
+       45
+      ],
+      [
+       "19_turhan_window",
+       40
+      ],
+      [
+       "22_divided_palace",
+       50
+      ],
+      [
+       "25_prince_suleyman",
+       40
+      ],
+      [
+       "26_sherbet",
+       40
+      ],
+      [
+       "28_meleki_tells",
+       40
+      ],
+      [
+       "30_order",
+       35
+      ],
+      [
+       "klip:02_search_rooms",
+       40
+      ],
+      [
+       "klip:00_hook",
+       45
+      ],
+      [
+       "34_curtain",
+       40
+      ],
+      [
+       "35_dawn_palace",
+       35
+      ],
+      [
+       "37_turhan_valide",
+       40
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "01_harem_night": {
+   "hareket": "derin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "02_search_rooms": {
+   "hareket": "takip",
+   "yon": "sol",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "03_kosem_portrait": {
+   "hareket": "sakin"
+  },
+  "04_young_mahpeyker": {
+   "hareket": "derin"
+  },
+  "05_ahmed_kosem": {
+   "hareket": "sakin"
+  },
+  "06_children": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "07_sultanahmet": {
+   "hareket": "derin"
+  },
+  "08_janissary_riot": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "09_murad_accession": {
+   "hareket": "yaklas"
+  },
+  "10_kosem_lattice": {
+   "hareket": "derin"
+  },
+  "11_viziers_wait": {
+   "hareket": "sakin"
+  },
+  "12_murad_adult": {
+   "hareket": "yaklas"
+  },
+  "13_kosem_grief": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "14_kosem_pleads": {
+   "hareket": "sakin"
+  },
+  "15_ibrahim_throne": {
+   "hareket": "sakin"
+  },
+  "16_kosem_sent_away": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "17_deposition": {
+   "hareket": "sakin"
+  },
+  "18_child_mehmed_throne": {
+   "hareket": "yaklas"
+  },
+  "19_turhan_window": {
+   "hareket": "yaklas"
+  },
+  "20_kosem_janissaries": {
+   "hareket": "sakin"
+  },
+  "21_turhan_suleyman": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "22_divided_palace": {
+   "hareket": "derin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "23_secret_letter": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "24_letter_janissaries": {
+   "hareket": "derin",
+   "efekt": [
+    "kivilcim"
+   ]
+  },
+  "25_prince_suleyman": {
+   "hareket": "sakin"
+  },
+  "26_sherbet": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "27_meleki_listens": {
+   "hareket": "yaklas"
+  },
+  "28_meleki_tells": {
+   "hareket": "sakin"
+  },
+  "29_turhan_mehmed": {
+   "hareket": "yaklas"
+  },
+  "30_order": {
+   "hareket": "sakin"
+  },
+  "31_aghas_gather": {
+   "hareket": "derin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "32_kosem_hides": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "33_empty_room": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "34_curtain": {
+   "hareket": "sakin"
+  },
+  "35_dawn_palace": {
+   "hareket": "derin"
+  },
+  "36_tomb": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "37_turhan_valide": {
+   "hareket": "sakin"
+  },
+  "38_lala_close": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  }
+ }
+}

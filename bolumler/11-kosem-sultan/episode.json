@@ -1,0 +1,434 @@
+{
+ "workdir": "work",
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "output": "cikti/Lala_Anlatiyor_11_Kosem_Sultan_1651.mp4",
+ "brand": "LALA ANLATIYOR",
+ "title": "Osmanlı'nın En Güçlü Kadını Sarayda Öldürüldü",
+ "subtitle": "Kösem Sultan, 1651",
+ "kanca": {
+  "yazi": "KÖSEM SULTAN SARAYDA ÖLDÜRÜLDÜ",
+  "gorsel": "00_hook",
+  "y": 0.7,
+  "punto": 90,
+  "efekt": [
+   "mum"
+  ]
+ },
+ "sections": [
+  {
+   "label": "RAMAZAN GECESİ, 1651",
+   "pieces": [
+    {
+     "audio": "p01.wav",
+     "text": "Kösem Sultan sarayda öldürüldü. Bin altı yüz elli bir yılının eylül ayı, bir ramazan gecesi. Topkapı Sarayı'nın haremi karanlık. Koridorlarda fenerli adamlar dolaşıyor. Kapıları tek tek açıyor, odalara bakıyorlar. Aradıkları kişi altmış iki yaşında bir kadın. Otuz yıla yakın bir süre Osmanlı'yı perde arkasından yöneten kadın: Kösem Sultan. İki padişahın annesi, bir padişahın büyükannesi. Ve o gece kendi sarayında saklanacak bir yer arıyor. Peki Osmanlı'nın en güçlü kadını neden kendi sarayında aranıyordu? Bu emri kim verdi? Cevap, aynı sarayda yaşayan genç bir annede saklı.",
+     "shots": [
+      [
+       "klip:00_hook",
+       140
+      ],
+      [
+       "01_harem_night",
+       90
+      ],
+      [
+       "klip:02_search_rooms",
+       90
+      ],
+      [
+       "03_kosem_portrait",
+       90
+      ],
+      [
+       "klip:18_child_mehmed_throne",
+       60
+      ],
+      [
+       "21_turhan_suleyman",
+       70
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "HAREMDEN TAHTA",
+   "pieces": [
+    {
+     "audio": "p02.wav",
+     "text": "Hikâyenin başına dönelim. Kösem saraya çok genç yaşta geldi. Asıl adı tam olarak bilinmiyor. Sarayda ona Mahpeyker dendi, yani ay yüzlü. Genç padişah Birinci Ahmed onu çok sevdi ve gözdesi yaptı. Kösem padişaha birçok çocuk doğurdu. Ama bin altı yüz on yedide Ahmed daha yirmili yaşlarında hayatını kaybetti. Tahta önce kardeşi Mustafa, sonra Ahmed'in büyük oğlu Genç Osman çıktı. Genç Osman'ı yeniçeriler öldürdü ve saray karıştı. Bin altı yüz yirmi üçte sıra Kösem'in oğluna geldi. Dördüncü Murad on bir yaşında padişah oldu. Bir çocuk ülkeyi yönetemezdi. Devleti yıllarca annesi yönetti. Kösem artık valide sultandı. Vezirler ona danışıyor, mektuplar onun odasına geliyordu.",
+     "shots": [
+      [
+       "04_young_mahpeyker",
+       100
+      ],
+      [
+       "05_ahmed_kosem",
+       100
+      ],
+      [
+       "06_children",
+       90
+      ],
+      [
+       "07_sultanahmet",
+       80
+      ],
+      [
+       "08_janissary_riot",
+       80
+      ],
+      [
+       "09_murad_accession",
+       100
+      ],
+      [
+       "10_kosem_lattice",
+       90
+      ],
+      [
+       "11_viziers_wait",
+       70
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "OĞULLAR",
+   "pieces": [
+    {
+     "audio": "p03.wav",
+     "text": "Ama bu gücün ağır bir bedeli vardı. Murad büyüdü ve çok sert bir padişah oldu. Tahtını korumak için kardeşlerini birer birer öldürttü. Bunların ikisi Kösem'in kendi oğullarıydı: Süleyman ve Kasım. Geriye tek bir kardeş kaldı: İbrahim. Kösem'in yalvarması onu kurtardı. Bin altı yüz kırkta Murad öldü ve İbrahim tahta çıktı. Ama İbrahim'in ruh sağlığı yerinde değildi. Korkuları ve ani öfkeleri sarayı huzursuz etti. Bir gün annesini bile saraydan uzaklaştırdı. Bin altı yüz kırk sekizde devlet adamları İbrahim'i tahttan indirdi. Kösem de buna razı oldu. On gün sonra İbrahim öldürüldü. Tahta Kösem'in altı yaşındaki torunu çıktı: Dördüncü Mehmed.",
+     "shots": [
+      [
+       "12_murad_adult",
+       110
+      ],
+      [
+       "13_kosem_grief",
+       110
+      ],
+      [
+       "14_kosem_pleads",
+       100
+      ],
+      [
+       "15_ibrahim_throne",
+       110
+      ],
+      [
+       "16_kosem_sent_away",
+       90
+      ],
+      [
+       "17_deposition",
+       90
+      ],
+      [
+       "klip:18_child_mehmed_throne",
+       90
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "İKİ VALİDE",
+   "pieces": [
+    {
+     "audio": "p04.wav",
+     "text": "Gelenek belliydi. Küçük padişahın annesi valide sultan olurdu. Mehmed'in annesi Turhan Sultan'dı. Turhan çocuk yaşta Kırım hanı tarafından Kösem Sultan'a hediye olarak gönderilmişti. Yani yıllar önce Kösem'in hizmetine giren bir cariye, şimdi onun karşısındaydı. Ama Turhan o yıllarda henüz yirmili yaşlarının başındaydı. Saray onu tecrübesiz buldu ve yetkiyi yine Kösem'e verdi. Kösem bu kez büyük valide oldu ve torununun adına devleti yönetti. Yeniçeri ağaları onun yanındaydı. Turhan ise sessizce bekledi. Onun yanında da haremin ağaları vardı. En önemlisi, küçük padişahın eğitmeni Uzun Süleyman Ağa'ydı. Üç yıl boyunca saray iki kadın arasında ikiye bölündü. Bir yanda tecrübeli ve güçlü büyükanne. Öbür yanda oğlunun tahtını korumak isteyen genç anne. Bin altı yüz elli bir yazında gerilim son noktaya geldi.",
+     "shots": [
+      [
+       "19_turhan_window",
+       120
+      ],
+      [
+       "03_kosem_portrait",
+       80
+      ],
+      [
+       "20_kosem_janissaries",
+       110
+      ],
+      [
+       "21_turhan_suleyman",
+       110
+      ],
+      [
+       "22_divided_palace",
+       140
+      ],
+      [
+       "29_turhan_mehmed",
+       90
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ŞERBET PLANI",
+   "pieces": [
+    {
+     "audio": "p05.wav",
+     "text": "Kaynaklara göre Kösem bir plan kurdu. Küçük padişah Mehmed tahttan indirilecekti. Yerine öbür torunu, Dilaşub Sultan'ın oğlu Süleyman geçecekti. Kösem yeniçeri ağalarına gizli mektuplar yazdı. Önce Turhan'ı destekleyen harem ağaları ortadan kaldırılacaktı. Sonra küçük Mehmed'e zehirli bir şerbet içirilecekti. Ama sarayda sır uzun süre saklanmaz. İki validenin arasında gidip gelen Melekî Kadın planı duydu ve her şeyi Turhan'a anlattı. Turhan bekleyemezdi. Oğlunun hayatı tehlikedeydi. Kösem'in öldürülmesine karar verdi ve bu işi Uzun Süleyman Ağa'ya verdi. O gece Süleyman Ağa ve adamları harekete geçti.",
+     "shots": [
+      [
+       "23_secret_letter",
+       100
+      ],
+      [
+       "klip:24_letter_janissaries",
+       100
+      ],
+      [
+       "25_prince_suleyman",
+       90
+      ],
+      [
+       "26_sherbet",
+       90
+      ],
+      [
+       "27_meleki_listens",
+       80
+      ],
+      [
+       "28_meleki_tells",
+       90
+      ],
+      [
+       "30_order",
+       90
+      ],
+      [
+       "31_aghas_gather",
+       80
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "DOLAPTAKİ SULTAN",
+   "pieces": [
+    {
+     "audio": "p06.wav",
+     "text": "Ağalar Kösem'in dairesine girdi. Odaları aradılar ama ilk anda onu bulamadılar. Sonunda onu bir elbise dolabının içinde saklanırken buldular. Altmış iki yaşındaki sultanı dolaptan çıkardılar. Anlatılanlara göre perde ipiyle boğuldu. Bazı kaynaklar kendi saç örgüleriyle boğulduğunu yazar. Sabah olduğunda Osmanlı'nın en güçlü kadını artık yoktu. Haber İstanbul'da büyük bir öfkeye yol açtı. Kösem, Sultanahmet'te kocası Birinci Ahmed'in yanına gömüldü. Hizmetindeki kadınlar Eski Saray'a gönderildi, her birine para verilip evlendirildiler. Onu destekleyen yeniçeri ağaları kısa sürede öldürüldü. Turhan Sultan ise otuz yılı aşkın bir süre sarayın en güçlü kadını oldu. Peki Kösem gerçekten torununu zehirletecek miydi? Yoksa bu plan, rakiplerinin onu ortadan kaldırmak için uydurduğu bir hikâye miydi? Böyle hikâyeler için abone ol.",
+     "shots": [
+      [
+       "klip:02_search_rooms",
+       70
+      ],
+      [
+       "klip:32_kosem_hides",
+       100
+      ],
+      [
+       "klip:00_hook",
+       90
+      ],
+      [
+       "34_curtain",
+       100
+      ],
+      [
+       "33_empty_room",
+       90
+      ],
+      [
+       "35_dawn_palace",
+       80
+      ],
+      [
+       "36_tomb",
+       100
+      ],
+      [
+       "37_turhan_valide",
+       110
+      ],
+      [
+       "38_lala_close",
+       70
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "01_harem_night": {
+   "hareket": "derin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "02_search_rooms": {
+   "hareket": "takip",
+   "yon": "sol",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "03_kosem_portrait": {
+   "hareket": "sakin"
+  },
+  "04_young_mahpeyker": {
+   "hareket": "derin"
+  },
+  "05_ahmed_kosem": {
+   "hareket": "sakin"
+  },
+  "06_children": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "07_sultanahmet": {
+   "hareket": "derin"
+  },
+  "08_janissary_riot": {
+   "hareket": "sarsinti",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "09_murad_accession": {
+   "hareket": "yaklas"
+  },
+  "10_kosem_lattice": {
+   "hareket": "derin"
+  },
+  "11_viziers_wait": {
+   "hareket": "sakin"
+  },
+  "12_murad_adult": {
+   "hareket": "yaklas"
+  },
+  "13_kosem_grief": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "14_kosem_pleads": {
+   "hareket": "sakin"
+  },
+  "15_ibrahim_throne": {
+   "hareket": "sakin"
+  },
+  "16_kosem_sent_away": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "17_deposition": {
+   "hareket": "sakin"
+  },
+  "18_child_mehmed_throne": {
+   "hareket": "yaklas"
+  },
+  "19_turhan_window": {
+   "hareket": "yaklas"
+  },
+  "20_kosem_janissaries": {
+   "hareket": "sakin"
+  },
+  "21_turhan_suleyman": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "22_divided_palace": {
+   "hareket": "derin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "23_secret_letter": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "24_letter_janissaries": {
+   "hareket": "derin",
+   "efekt": [
+    "kivilcim"
+   ]
+  },
+  "25_prince_suleyman": {
+   "hareket": "sakin"
+  },
+  "26_sherbet": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "27_meleki_listens": {
+   "hareket": "yaklas"
+  },
+  "28_meleki_tells": {
+   "hareket": "sakin"
+  },
+  "29_turhan_mehmed": {
+   "hareket": "yaklas"
+  },
+  "30_order": {
+   "hareket": "sakin"
+  },
+  "31_aghas_gather": {
+   "hareket": "derin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "32_kosem_hides": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "33_empty_room": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "34_curtain": {
+   "hareket": "sakin"
+  },
+  "35_dawn_palace": {
+   "hareket": "derin"
+  },
+  "36_tomb": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "37_turhan_valide": {
+   "hareket": "sakin"
+  },
+  "38_lala_close": {
+   "hareket": "sakin",
+   "efekt": [
+    "mum"
+   ]
+  }
+ },
+ "klipler_not": "klip:<ad> çekimleri klipler/<ad>.mp4 dosyasını oynatır (Google Flow Veo 3.1 Lite, 17 Aralık 2026, ayrıntı klipler/README.md). Klip yoksa çekim adındaki 'klip:' önekini sil, aynı adlı görsel kullanılır."
+}
