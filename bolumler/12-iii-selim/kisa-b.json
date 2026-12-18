@@ -12,12 +12,13 @@
  "workdir": "work_b",
  "output": "../../videos/2026-12-18-iii-selim-kisa-b.mp4",
  "kanca": {
-  "yazi": "PADİŞAHI KURTARILMADAN ÖLDÜRDÜLER",
+  "yazi": "KURTARICILAR ÇOK GEÇ KALDI",
   "gorsel": "28_alemdar_grief",
   "punto": 90,
   "efekt": [
    "toz"
-  ]
+  ],
+  "duraklama": 2
  },
  "sections": [
   {
@@ -25,59 +26,63 @@
    "pieces": [
     {
      "audio": "kb.wav",
-     "text": "Padişahı kurtarıcılar gelmeden öldürdüler. Bin sekiz yüz sekiz, Topkapı Sarayı. Eski padişah Üçüncü Selim bir yıldır sarayda kilitli. Yeni bir ordu kurmak istemiş, isyanla tahttan indirilmişti. Şimdi onu seven Alemdar Mustafa Paşa binlerce askerle sarayın kapısında. Amaç Selim'i yeniden tahta çıkarmak. Ama içerideki padişah Dördüncü Mustafa paniğe kapıldı. Kaynaklara göre Selim'in ve küçük kardeşi Mahmud'un öldürülmesini emretti. Saray adamları Selim'in dairesine girdi. Selim direndi, ama öldürüldü. Kapı kırıldığında kurtarıcılar onun cansız bedeniyle karşılaştı. Mahmud ise çatıya çıkarak kurtuldu ve aynı gün padişah oldu. Peki Selim'i yenilikleri mi öldürdü? Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
+     "text": "Kurtarıcılar gelmişti, ama çok geç. Bin sekiz yüz sekiz, Topkapı Sarayı. Eski padişah Üçüncü Selim bir yıldır sarayda kilitli. Selim tambur çalan, beste yapan farklı bir padişahtı. Avrupa usulünde Nizam-ı Cedid adında yeni bir ordu kurmuştu. Bu yenilik yeniçerileri öfkelendirdi. Bin sekiz yüz yedide Kabakçı Mustafa isyanı çıktı ve Selim tahtı amcasının oğlu Dördüncü Mustafa'ya bırakmak zorunda kaldı. Ama Selim'i sevenler pes etmedi. Şimdi Rusçuk'un güçlü yöneticisi Alemdar Mustafa Paşa binlerce askerle sarayın kapısında. Amaç Selim'i yeniden tahta çıkarmak. Ama içerideki padişah Dördüncü Mustafa paniğe kapıldı. Hanedanda ondan başka yalnızca iki erkek vardı. Kaynaklara göre Selim'in ve küçük kardeşi Mahmud'un öldürülmesini emretti. Saray adamları Selim'in dairesine girdi. Selim direndi, uzun bir boğuşma oldu, ama öldürüldü. Kapı kırıldığında kurtarıcılar onun cansız bedeniyle karşılaştı. Mahmud ise anlatılanlara göre çatıya çıkarak kurtuldu ve aynı gün padişah oldu. Peki Selim'i yenilikleri mi öldürdü, yoksa geç kalan kurtarıcılar mı? Yorumlara yaz. Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
      "shots": [
       [
        "28_alemdar_grief",
-       60
+       43
       ],
       [
        "12_kafes",
-       40
+       91
+      ],
+      [
+       "04_selim_music",
+       54
       ],
       [
        "06_nizam_cedid",
-       40
+       99
       ],
       [
        "08_yamak_revolt",
-       40
+       124
       ],
       [
        "16_alemdar_march",
-       40
+       123
       ],
       [
        "02_doors_forced",
-       35
+       37
       ],
       [
        "20_mustafa_panic",
-       40
+       103
       ],
       [
        "22_men_corridor",
-       35
+       116
       ],
       [
        "23_selim_stands",
-       40
+       53
       ],
       [
        "27_gate_broken",
-       35
-      ],
-      [
-       "00_hook",
-       40
+       65
       ],
       [
        "26_mahmud_roof",
-       40
+       80
       ],
       [
-       "30_mahmud_accession",
-       40
+       "34_selim_dream",
+       85
+      ],
+      [
+       "35_lala_close",
+       75
       ]
      ]
     }
