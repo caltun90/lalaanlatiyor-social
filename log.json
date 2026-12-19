@@ -130,9 +130,12 @@
     "no": 13,
     "slug": "pargali-ibrahim",
     "baslik": "Kanuni En Yakın Dostunu Boğdurdu | Pargalı İbrahim Paşa, 1536",
-    "durum": "hazir",
-    "notlar": "Stok oturumu 17 Aralık 2026 (sohbetten): senaryo.md (TDV İbrâhim Paşa Makbul; söz/fetva söylence diye; evlilik tartışmalı olduğu için yok), seslendirme_metni.txt (p01-p06, ka, kb), karakter_sayfasi_13.jpg ve 35 görsel + 35_lala_close (Google Flow, Nano Banana 3, kredi harcamadan; 21 ve 22 yeniden üretildi), Veo klibi yok (Flow kredisi bitti), harita:irakeyn (İstanbul, Tebriz, Bağdat). episode.json, kisa-a.json, kisa-b.json, kapak.jpg, kapak_short.jpg hazır. Başlık ve kapakta boğdurdu (önceki 12 katledildi). Köprü: Şehzade Mustafa (10). | 19 Aralık 2026 günlük görev (ara durum): uzun video n9nwuTlu0is yüklendi (3:46, yayın 19:00, kapak kapak.jpg). Kısa videolar işleniyor.",
+    "durum": "yuklendi",
+    "notlar": "Stok oturumu 17 Aralık 2026 (sohbetten): senaryo.md (TDV İbrâhim Paşa Makbul; söz/fetva söylence diye; evlilik tartışmalı olduğu için yok), seslendirme_metni.txt (p01-p06, ka, kb), karakter_sayfasi_13.jpg ve 35 görsel + 35_lala_close (Google Flow, Nano Banana 3, kredi harcamadan; 21 ve 22 yeniden üretildi), Veo klibi yok (Flow kredisi bitti), harita:irakeyn (İstanbul, Tebriz, Bağdat). episode.json, kisa-a.json, kisa-b.json, kapak.jpg, kapak_short.jpg hazır. Başlık ve kapakta boğdurdu (önceki 12 katledildi). Köprü: Şehzade Mustafa (10). | 19 Aralık 2026 günlük görev: sesler 5 Gemini isteğiyle üretildi (p01+p02, p03+p04, p05+p06 tek istekte üretilip aradaki sessizlikten bölündü, bölme noktaları sherpa-onnx ile dinlenip doğrulandı; ka, kb). Kısa A ve B metinleri KIT hedefine yaklaşmak için uzun senaryodaki kaynaklı cümlelerle uzatıldı; ka 2:58 çıktığı için 1,035x hızlandırıldı. Kısa B kancası 'Padişah dostunu iftara çağırdı, sabah o yoktu.' 17 hece olduğu için 2 saniyeye sığmazdı; ekran yazısıyla aynı 'İftara çağrıldı, sabahı görmedi.' yapıldı. WhisperX hizalaması GitHub Actions ile yapıldı. Harita klibi --concurrency=1 ile çizildi. Uzun video n9nwuTlu0is (3:46, yayın 19:00, kapak kapak.jpg). Kısa A 2:54 (YouTube Short GRt-xIKirPo API ile, 20:00, kapak_short.jpg işleme bittikten sonra; TikTok Buffer ile kisa-a-ig.mp4, 20:00, isAiGenerated true). Kısa B 1:45 (Instagram Reels Buffer ile kisa-b-ig.mp4, 20:00, isAiGenerated true). -ig sürümlerinde kapak 0,1 sn. Kancalar: KANUNİ EN YAKIN DOSTUNU BOĞDURDU (uzun ve A, 1,86 sn), İFTARA ÇAĞRILDI, SABAHI GÖRMEDİ (B, 1,87 sn). Buffer gönderileri API'den geri okunup 'scheduled' doğrulandı. Yapay zeka etiketi: containsSyntheticMedia yükleme gövdesinde gönderildi; videos.update 403 insufficientPermissions (GRt-xIKirPo, bir kez); kanaldaki son 18 videonun hiçbirinde etiket yok, Studio'dan elle işaretlenmeli.",
     "uzun_youtube": "n9nwuTlu0is",
-    "tarih": "2026-12-19"
+    "tarih": "2026-12-19",
+    "kisa_yt_post": "YouTube API ile doğrudan: GRt-xIKirPo",
+    "kisa_tiktok_post": "6b262f28b69b913abbabd339",
+    "instagram_post": "Buffer 6b262f2926775268ff33c1e6 (Reels, videos/2026-12-19-pargali-ibrahim-kisa-b-ig.mp4, 19 Aralık 20:00)"
   }
 ]
