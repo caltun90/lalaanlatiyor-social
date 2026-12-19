@@ -35,7 +35,7 @@ def main():
         props.update({'sure': round(sure, 2), 'genislik': gw, 'yukseklik': gh})
         pf = os.path.join(wd, f'harita_{ad}.props.json'); json.dump(props, open(pf, 'w', encoding='utf-8'), ensure_ascii=False)
         out = os.path.join(wd, f'harita_{ad}.mp4')
-        cmd = ['npx', 'remotion', 'render', 'src/index.ts', 'Harita', out, f'--props={pf}', '--concurrency=2', '--crf=18', '--log=error']
+        cmd = ['npx', 'remotion', 'render', 'src/index.ts', 'Harita', out, f'--props={pf}', '--concurrency=1', '--crf=18', '--log=error']
         if chrome: cmd.append(f'--browser-executable={chrome}')
         print('harita çiziliyor:', ad, f'{sure:.1f} sn', f'{gw}x{gh}', flush=True)
         subprocess.run(cmd, cwd=HERE, check=True)
