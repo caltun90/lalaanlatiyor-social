@@ -17,7 +17,8 @@
   "punto": 92,
   "efekt": [
    "mum"
-  ]
+  ],
+  "duraklama": 2
  },
  "sections": [
   {
@@ -25,55 +26,87 @@
    "pieces": [
     {
      "audio": "kb.wav",
-     "text": "Padişah dostunu iftara çağırdı, sabah o yoktu. Bin beş yüz otuz altı. Sadrazam Pargalı İbrahim Paşa, Kanuni Sultan Süleyman'ın gençlik arkadaşı ve devletin ikinci adamı. Kanuni onu saraydan alıp doğrudan sadrazam yapmış, ona Atmeydanı'nda bir saray yaptırmıştı. Ama İbrahim güçlendikçe düşmanları da çoğaldı. İran seferinde serasker sultan unvanını kullandı. Bağdat'ta seferin hazine sorumlusu İskender Çelebi'yi idam ettirdi. Sarayda öfke büyüdü. Bir ramazan akşamı Kanuni, İbrahim'i iftara çağırdı. İbrahim her zamanki gibi geldi ve sarayda kaldı. O gece boğularak öldürüldü. Tarih ona önce Makbul, sonra Maktul dedi. Sevilen İbrahim, öldürülen İbrahim oldu. Peki suçlu kimdi? Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
+     "text": "İftara çağrıldı, sabahı görmedi. Bin beş yüz otuz altı. Sadrazam Pargalı İbrahim Paşa, Kanuni Sultan Süleyman'ın gençlik arkadaşı ve devletin ikinci adamı. İbrahim, Parga yakınlarında doğdu ve küçük yaşta İstanbul'a getirildi. Manisa'da genç şehzade Süleyman'ın hizmetindeydi ve kısa sürede onun en yakın arkadaşı oldu. Süleyman padişah olunca İbrahim'i de yanında İstanbul'a getirdi. Üç yıl sonra onu saraydan alıp doğrudan sadrazam yaptı. Bu, o güne kadar görülmemiş bir şeydi. Üstelik ondan önce tecrübeli ve yaşlı paşalar sırada bekliyordu. Kanuni ona Atmeydanı'nda bir saray da yaptırdı. O saray bugün hâlâ Sultanahmet'te duruyor. Ama İbrahim güçlendikçe düşmanları da çoğaldı. Kaynaklar, Hürrem Sultan'ın ona düşmanlığını anlatır. İran seferinde serasker sultan unvanını kullandı. Bir paşanın adının yanındaki sultan kelimesi birçok kişiyi rahatsız etti. Bağdat'ta seferin hazine sorumlusu İskender Çelebi'yi idam ettirdi. Sarayda öfke büyüdü. Kanuni'nin kulağına her gün yeni bir şikâyet geliyordu. Bir ramazan akşamı Kanuni, İbrahim'i iftara çağırdı. İbrahim her zamanki gibi geldi ve sarayda kaldı. O gece boğularak öldürüldü. Kaynaklar padişahın bu emri neden verdiğini açıkça yazmaz. Bir söylenceye göre Kanuni, yıllar önce ona yaşadığı sürece onu öldürtmeyeceğine söz vermişti. Cenazesi Galata'da, tersane yakınlarına gömüldü. Tarih ona önce Makbul, sonra Maktul dedi. Sevilen İbrahim, öldürülen İbrahim oldu. Peki suçlu kimdi? Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
      "shots": [
       [
        "25_invitation",
-       60
-      ],
-      [
-       "00_hook",
        45
       ],
       [
+       "00_hook",
+       35
+      ],
+      [
        "02_friends_walk",
-       40
+       30
+      ],
+      [
+       "03_parga",
+       30
+      ],
+      [
+       "05_manisa_friends",
+       35
+      ],
+      [
+       "07_accession_1520",
+       30
       ],
       [
        "08_grand_vizier",
-       40
+       35
+      ],
+      [
+       "09_old_pashas",
+       30
       ],
       [
        "10_ibrahim_palace",
+       30
+      ],
+      [
+       "13_hurrem",
        35
       ],
       [
        "17_serasker_sultan",
-       40
-      ],
-      [
-       "20_iskender",
-       40
-      ],
-      [
-       "22_court_anger",
        35
       ],
       [
+       "20_iskender",
+       35
+      ],
+      [
+       "22_court_anger",
+       30
+      ],
+      [
+       "23_complaints",
+       30
+      ],
+      [
        "26_ibrahim_arrives",
-       40
+       35
       ],
       [
        "28_mute_guards",
-       40
+       35
       ],
       [
        "29_closed_door",
-       40
+       30
+      ],
+      [
+       "31_coffin_galata",
+       30
       ],
       [
        "34_two_names",
        45
+      ],
+      [
+       "35_lala_close",
+       35
       ]
      ]
     }
