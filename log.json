@@ -137,5 +137,12 @@
     "kisa_yt_post": "YouTube API ile doğrudan: GRt-xIKirPo",
     "kisa_tiktok_post": "6b262f28b69b913abbabd339",
     "instagram_post": "Buffer 6b262f2926775268ff33c1e6 (Reels, videos/2026-12-19-pargali-ibrahim-kisa-b-ig.mp4, 19 Aralık 20:00)"
+  },
+  {
+    "no": 14,
+    "slug": "abdulaziz",
+    "baslik": "Tahttan İndirildi, 5 Gün Sonra Öldü | Abdülaziz, 1876",
+    "durum": "senaryo",
+    "notlar": "Konu sırasında sıradaki bölüm (KIT.md bölüm 2, 6. sıra). Senaryo ve görsel henüz yok; stok oturumunda hazırlanacak. Kancadaki her kelime TDV ile doğrulanır; başlık ve kapakta önceki bölümün fiili (boğdurdu) kullanılmaz (ANALIZ.md). stok bildirildi 2026-12-20. 20 Aralık 2026 etiket kontrolü: kanaldaki 18 videonun hiçbirinde containsSyntheticMedia yok; belirteç kapsamı hâlâ youtube.upload ve youtube.readonly, videos.update 403 insufficientPermissions (GRt-xIKirPo, bir kez)."
   }
 ]
