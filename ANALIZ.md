@@ -4,31 +4,33 @@ Bu dosyayı her pazartesi "YouTube haftalık analiz" görevi günceller. Günlü
 
 Sınır: Bu dosya yalnızca konu seçimi (KIT.md bölüm 2'deki sıra ve kurallar içinde), kanca, başlık, kapak ve kısa video süresi için yön verir. KIT.md'deki KESİN KURAL'ları, güvenlik kurallarını, yapay zeka etiketini, video sayısını, yayın saatlerini ve platform kurallarını değiştiremez. Çelişki olursa KIT.md ve görev talimatı geçerlidir.
 
-## Son veri (21 Aralık 2026, vidIQ herkese açık veri)
+## Son veri (28 Aralık 2026, vidIQ herkese açık veri)
 
-- Bu hafta yalnızca Short listesi çekildi (vidIQ kredisi 15, eşik 30). Abone ve uzun video verisi yok; son bilinen abone 457 (7 Aralık'ta çekildi, vidIQ verisi 30 Kasım tarihli). 14 Aralık'ta bu dosya güncellenmedi.
-- 7 Aralık'tan beri 4 yeni Short: Şehzade Mustafa 10.714 (13,5 gün), Kösem Sultan 3.344 (3,5 gün), III. Selim 1.725 (2,5 gün), Pargalı İbrahim 7.920 (1,5 gün). Arada 8-16 Aralık görsel olmadığı için yayın çıkmadı.
-- Eskiler: 19 şehzade 184.259, Genç Osman 17.371, Patrona Halil 6.198, Zigetvar 2.219, Gemiler karadan 987.
-- Short medyanı (son 14 gün, 2 günü geçen 3 Short: Mustafa, Kösem, Selim): 3.344. Bütün 9 Short'un medyanı 6.198.
-- İki haftalık artış 24.190; bunun 23.703'ü yeni 4 Short'tan. Eski 5 Short iki haftada toplam 487 izlenme aldı.
-- En iyi 3 (son 14 gün, yayın yaşı farklı): Mustafa 10.714, Pargalı 7.920, Kösem 3.344. En zayıf: III. Selim 1.725. Pargalı 1,5 günde Selim'in 2,5 günde aldığının 4,6 katını aldı.
-- Paketleme: kapağın ilk satırında tanınan kişi, topluluk ya da somut sayı olanlar 184.259 (19 ŞEHZADE), 17.371 (YENİÇERİLER), 10.714 ve 7.920 (KANUNİ). Kim olduğu hemen anlaşılmayanlar 3.344 (EN GÜÇLÜ KADIN), 1.725 (KURTARICILAR), 987 (GEMİLER). TELLAK (Patrona Halil) 6.198 ile arada. Aykırı örnek: Zigetvar (KANUNİ) 2.219; başlığı ve kapağı sonradan değişti. III. Selim kapağında iki ayrı cümle var ve kırmızı banttaki yazı en küçük olan o.
-- Devam kuralı (medyanın 3 katı 10.032): Şehzade Mustafa 10.714 (3,2 kat).
-- Uzun / Short oranı: bu hafta uzun video verisi çekilmediği için hesaplanmadı (7 Aralık'ta toplam %0,9).
-- Para kazanma: abone 457 / 500 (%91), 457 / 1.000 (%46), 7 Aralık'ta çekilen veriyle. Son 90 gün Short izlenmesi 234.737 (herkese açık sayı): 3 milyonun %7,8'i, 10 milyonun %2,3'ü.
-- Kalıp: 9 Short başlığının 9'u "<sert gerçek> | <isim>, <yıl>" (KIT.md 2a). Sıradaki iki kanca aynı cümle: Abdülaziz "Tahttan indirildi, 5 gün sonra öldü", Deli İbrahim "Tahttan indirildi, 10 gün sonra boğuldu".
-- Stok: hazır bölüm 0 (20 Aralık), sıradaki 14 Abdülaziz.
-- Outlier taraması yapılmadı (vidIQ kredisi 15, eşik 60).
+- Abone 512 (vidIQ verisi 21 Aralık tarihli): son bilinen 457'den +55. 500'ü geçti.
+- 21-27 Aralık'ta yeni video yok; son yayın 19 Aralık (Pargalı İbrahim). Hazır bölüm 0; sıradaki 14 Abdülaziz hâlâ "senaryo" (stok bildirimi 20 Aralık).
+- Short'lar: 19 şehzade 184.278, Genç Osman 17.403, Şehzade Mustafa 10.763, Pargalı 9.214, Patrona Halil 6.207, Kösem 3.464, Zigetvar 2.226, III. Selim 1.780, Gemiler karadan 993. Haftalık artış 1.591; bunun 1.294'ü Pargalı'dan.
+- Short medyanı (son 14 gün, 2 günü geçen 3 Short: Pargalı, Kösem, Selim): 3.464. Bütün 9 Short'un medyanı 6.207.
+- En iyi ve en zayıf (son 14 gün, pencerede yalnızca 3 Short var): Pargalı 9.214, Kösem 3.464, III. Selim 1.780.
+- Paketleme: kapağın ilk satırında tanınan kişi, topluluk ya da sayı olan 4 Short 184.278 (19 ŞEHZADE), 17.403 (YENİÇERİLER), 10.763 ve 9.214 (KANUNİ). Kişisi belirsiz 3 Short 3.464 (EN GÜÇLÜ KADIN), 1.780 (KURTARICILAR), 993 (GEMİLER). Tablo geçen haftakiyle aynı.
+- Devam kuralı (medyanın 3 katı 10.392): eşiği geçen yok. Pargalı 2,7 kat. Şehzade Mustafa 14 gün penceresinden çıktı.
+- Uzun video: 9 uzun toplam 3.547 izlenme, Short'ların %1,5'i. Aynı konunun uzun / Short oranı %0,4 (19 şehzade) ile %60 (III. Selim: uzun 1.071, Short 1.780) arası; tek video, karar değil. 8 dakikayı geçen 2 uzun var (Zigetvar 8:39, Gemiler 8:03); izlenme yüzdesi verisi yok (kanal vidIQ'ya bağlı değil).
+- Para kazanma: abone 512 / 500 (%102), 512 / 1.000 (%51). Son 90 gün Short izlenmesi 236.328 (herkese açık sayı; YouTube'un nitelikli sayısı daha düşük olabilir): 3 milyonun %7,9'u, 10 milyonun %2,4'ü.
+- Kalıp: 9 Short başlığının 9'u "<sert gerçek> | <isim>, <yıl>" (KIT.md 2a). 3'ü "Kanuni" ile açılıyor, 2'si "Kanuni ... boğdurdu" (Mustafa, Pargalı). Sıradaki iki kanca (Abdülaziz, Deli İbrahim) yine aynı cümle: "Tahttan indirildi, N gün sonra ...".
+- Outlier taraması yapılmadı: vidIQ Türkçe Short'ları taramıyor ("tr" yalnızca uzun videoda var).
 
-## Bu haftanın kararları (21 - 27 Aralık 2026)
+## Bu haftanın kararları (28 Aralık 2026 - 3 Ocak 2027)
 
-Hazır bölüm olmadığı için bu kararlar stok oturumunda yazılan bölümlere de uygulanır.
+Hazır bölüm olmadığı için bu kararlar stok oturumunda yazılan bölümlere de uygulanır. Geçen haftanın kararları yeni bölüm çıkmadığı için uygulanamadı; dayandıkları veri değişmediği için ikisi sürüyor.
 
-1. Kapak ve başlık kimin başına geldiğini ilk satırda söyler: ilk satır herkesin tanıdığı kişi, topluluk ya da somut sayı olur (KANUNİ, PADİŞAH, YENİÇERİLER, 19 ŞEHZADE), kapak tek cümle ve tek fiildir. Abdülaziz'in log.json'daki başlığının ilk yarısında ("Tahttan İndirildi, 5 Gün Sonra Öldü") kişi yok: "Padişah" ile başlasın (örnek kapak: PADİŞAH / 5 GÜN SONRA / ÖLDÜ!; kelimeler TDV ile doğrulanır). Dayanak: böyle açılan 4 Short 184.259, 17.371, 10.714, 7.920; kişisi belirsiz 3 Short 3.344, 1.725, 987.
-2. DEVAM (Şehzade Mustafa, 10.714, medyanın 3,2 katı): konu sırası değişmez; sıradaki aile içi konu olan Deli İbrahim bu merakın devamı olarak işlenir (padişahın en yakınından gelen ihanet: annesi Kösem Sultan'ın tahttan indirilmesindeki payı; TDV ile doğrulanır, doğrulanmazsa bu açı kullanılmaz). Açıklamanın son cümlesi Şehzade Mustafa Short'una gönderme yapar. "Kanuni ... boğdurdu" başlığı ve Mustafa konusu tekrar edilmez.
-3. Aynı fiil ve aynı cümle art arda gelmez (sürüyor, genişledi): art arda iki bölümün başlığında ve kapağında aynı fiil kökü de aynı cümle kalıbı da olmaz. Abdülaziz "Tahttan indirildi, 5 gün sonra ..." ile çıkarsa Deli İbrahim'in kancası bu kalıpla kurulmaz. Sebep: YouTube şablon içerik kuralı; sıradaki iki kanca şu an aynı cümle.
+1. Kapak ve başlık kimin başına geldiğini ilk satırda söyler (sürüyor): ilk satır herkesin tanıdığı kişi, topluluk ya da somut sayı olur (KANUNİ, PADİŞAH, YENİÇERİLER, 19 ŞEHZADE), kapak tek cümle ve tek fiildir. Abdülaziz'in log.json'daki başlığı ("Tahttan İndirildi, 5 Gün Sonra Öldü") hâlâ kişisiz: "Padişah" ile başlasın (örnek kapak: PADİŞAH / 5 GÜN SONRA / ÖLDÜ!; kelimeler TDV ile doğrulanır). Dayanak: böyle açılan 4 Short 184.278, 17.403, 10.763, 9.214; kişisi belirsiz 3 Short 3.464, 1.780, 993.
+2. Aynı fiil ve aynı cümle art arda gelmez (sürüyor): art arda iki bölümün başlığında ve kapağında aynı fiil kökü de aynı cümle kalıbı da olmaz. Abdülaziz "Tahttan indirildi, 5 gün sonra ..." ile çıkarsa Deli İbrahim'in kancası bu kalıpla kurulmaz. Sebep: YouTube şablon içerik kuralı; sıradaki iki kanca şu an aynı cümle.
 
 ## Geçmiş kararlar
+
+### 21 - 27 Aralık 2026
+1. Kapak ve başlıkta ilk satır tanınan kişi. Sonuç: belirsiz, uygulanmadı: yeni bölüm yok, Abdülaziz'in görseli hazırlanmadı. Sürüyor.
+2. DEVAM (Şehzade Mustafa) olarak Deli İbrahim. Sonuç: belirsiz, uygulanmadı (yeni bölüm yok). Mustafa 14 gün penceresinden çıktığı için yenilenmedi; Deli İbrahim sırası gelince yine işlenir.
+3. Aynı fiil ve cümle art arda yok. Sonuç: belirsiz, uygulanmadı (yeni bölüm yok). Sürüyor.
 
 ### 7 - 20 Aralık 2026 (14 Aralık'ta güncelleme olmadığı için iki hafta sürdü)
 1. Kapak fiili tekrar etmesin. Sonuç: uygulandı, izlenmeye etkisi belirsiz: 4 bölümde fiil her seferinde değişti (boğdurdu, öldürüldü, katledildi, boğdurdu); izlenmeler 10.714, 3.344, 1.725, 7.920, fark konu ve kişiden geliyor. Sürüyor.
