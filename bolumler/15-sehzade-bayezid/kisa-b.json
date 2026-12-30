@@ -30,99 +30,103 @@
      "shots": [
       [
        "29_bargain",
-       45
+       206
       ],
       [
        "05_sultan_map",
-       35
+       177
       ],
       [
        "18_konya_armies",
-       85
+       603
+      ],
+      [
+       "13_two_roads",
+       206
       ],
       [
        "20_retreat",
-       50
+       275
       ],
       [
        "klip:21_writing_poem",
-       65
+       307
       ],
       [
        "22_sultan_reads",
-       80
+       715
       ],
       [
        "24_leaving_sons",
-       70
+       174
       ],
       [
        "klip:25_mountain_pass",
-       50
+       377
+      ],
+      [
+       "04_bursa",
+       181
       ],
       [
        "klip:26_welcome_jewels",
-       85
+       567
       ],
       [
        "28_locked",
-       40
+       199
       ],
       [
        "27_shah_thinks",
-       75
+       425
       ],
       [
        "30_selim_refuses",
-       65
+       400
       ],
       [
        "35_gold_caravan",
-       55
+       335
       ],
       [
        "31_kars",
-       45
+       231
       ],
       [
        "03_envoys_arrive",
-       70
+       400
       ],
       [
        "32_handover",
-       50
+       236
       ],
       [
        "klip:00_hook",
-       45
-      ],
-      [
-       "33_five_turbans",
-       35
+       207
       ],
       [
        "34_small_shoes",
-       50
+       251
       ],
       [
-       "36_sivas_tomb",
-       45
+       "29_bargain",
+       315
       ],
       [
        "38_old_father",
-       35
+       165
       ],
       [
        "37_selim_throne",
-       55
+       368
       ],
       [
        "09_two_brothers",
-       60
+       354
       ],
       [
        "35_lala_close",
-       75
+       460
       ]
      ]
     }

@@ -70,31 +70,31 @@
      "shots": [
       [
        "klip:00_hook",
-       140
-      ],
-      [
-       "02_held_room",
-       90
+       908
       ],
       [
        "01_qazvin",
-       70
+       315
+      ],
+      [
+       "02_held_room",
+       392
       ],
       [
        "03_envoys_arrive",
-       90
+       609
       ],
       [
        "04_bursa",
-       60
+       421
       ],
       [
        "klip:25_mountain_pass",
-       90
+       580
       ],
       [
        "05_sultan_map",
-       80
+       410
       ]
      ]
     }
@@ -109,23 +109,23 @@
      "shots": [
       [
        "06_birth_topkapi",
-       60
+       538
       ],
       [
        "07_family",
-       80
+       209
       ],
       [
        "08_empty_cushions",
-       130
+       924
       ],
       [
        "09_two_brothers",
-       110
+       787
       ],
       [
        "10_law_book",
-       130
+       1159
       ]
      ]
     }
@@ -140,31 +140,35 @@
      "shots": [
       [
        "11_hurrem_between",
-       70
+       332
       ],
       [
        "12_hurrem_tomb",
-       100
+       653
       ],
       [
        "13_two_roads",
-       120
+       838
       ],
       [
        "14_amasya",
-       80
+       410
       ],
       [
        "15_slow_march",
-       90
+       451
       ],
       [
        "16_gather_army",
-       100
+       689
+      ],
+      [
+       "05_sultan_map",
+       430
       ],
       [
        "17_fatwa",
-       160
+       703
       ]
      ]
     }
@@ -179,27 +183,27 @@
      "shots": [
       [
        "18_konya_armies",
-       110
+       663
       ],
       [
        "19_battle_dust",
-       80
+       559
       ],
       [
        "20_retreat",
-       90
+       635
       ],
       [
        "klip:21_writing_poem",
-       170
+       1090
       ],
       [
        "22_sultan_reads",
-       110
+       603
       ],
       [
        "23_order",
-       70
+       376
       ]
      ]
     }
@@ -214,35 +218,39 @@
      "shots": [
       [
        "24_leaving_sons",
-       70
+       636
       ],
       [
        "harita:kazvin",
-       150
+       937
       ],
       [
        "klip:26_welcome_jewels",
-       130
+       933
       ],
       [
        "27_shah_thinks",
-       70
+       484
       ],
       [
        "28_locked",
-       95
-      ],
-      [
-       "30_selim_refuses",
-       85
+       544
       ],
       [
        "29_bargain",
-       75
+       207
+      ],
+      [
+       "30_selim_refuses",
+       538
+      ],
+      [
+       "35_gold_caravan",
+       403
       ],
       [
        "31_kars",
-       45
+       207
       ]
      ]
     }
@@ -257,43 +265,43 @@
      "shots": [
       [
        "03_envoys_arrive",
-       70
+       522
       ],
       [
        "32_handover",
-       80
+       365
       ],
       [
        "33_five_turbans",
-       70
+       248
       ],
       [
        "34_small_shoes",
-       60
+       257
       ],
       [
        "35_gold_caravan",
-       90
+       555
       ],
       [
        "36_sivas_tomb",
-       100
+       587
       ],
       [
        "38_old_father",
-       60
+       204
       ],
       [
        "37_selim_throne",
-       70
+       335
       ],
       [
        "05_sultan_map",
-       80
+       529
       ],
       [
        "35_lala_close",
-       50
+       173
       ]
      ]
     }

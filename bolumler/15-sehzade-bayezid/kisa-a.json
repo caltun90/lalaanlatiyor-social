@@ -30,139 +30,151 @@
      "shots": [
       [
        "klip:00_hook",
-       55
+       364
+      ],
+      [
+       "01_qazvin",
+       273
       ],
       [
        "02_held_room",
-       60
+       465
       ],
       [
        "03_envoys_arrive",
-       75
+       451
       ],
       [
        "08_empty_cushions",
-       90
+       732
       ],
       [
        "09_two_brothers",
-       60
+       264
       ],
       [
        "07_family",
-       35
+       292
       ],
       [
        "10_law_book",
-       110
+       839
       ],
       [
        "12_hurrem_tomb",
-       50
+       183
       ],
       [
        "11_hurrem_between",
-       50
+       318
       ],
       [
        "14_amasya",
-       60
+       607
       ],
       [
        "15_slow_march",
-       50
+       386
       ],
       [
        "16_gather_army",
-       50
+       256
+      ],
+      [
+       "13_two_roads",
+       186
       ],
       [
        "17_fatwa",
-       75
+       397
       ],
       [
        "18_konya_armies",
-       55
+       501
       ],
       [
        "20_retreat",
-       40
+       259
       ],
       [
        "klip:21_writing_poem",
-       120
+       839
       ],
       [
        "22_sultan_reads",
-       75
+       589
       ],
       [
        "23_order",
-       55
+       368
       ],
       [
        "24_leaving_sons",
-       90
+       590
       ],
       [
        "klip:25_mountain_pass",
-       55
+       362
       ],
       [
        "klip:26_welcome_jewels",
-       90
+       514
       ],
       [
        "28_locked",
-       40
+       222
       ],
       [
        "27_shah_thinks",
-       70
+       400
       ],
       [
        "30_selim_refuses",
-       70
+       425
       ],
       [
        "29_bargain",
-       75
+       362
       ],
       [
        "31_kars",
-       35
+       270
       ],
       [
        "32_handover",
-       90
+       645
       ],
       [
        "33_five_turbans",
-       45
+       243
       ],
       [
        "34_small_shoes",
-       60
+       349
       ],
       [
        "35_gold_caravan",
-       75
+       418
+      ],
+      [
+       "36_sivas_tomb",
+       290
       ],
       [
        "38_old_father",
-       35
+       163
       ],
       [
        "37_selim_throne",
-       55
+       330
       ],
       [
        "05_sultan_map",
-       90
+       441
       ],
       [
        "35_lala_close",
-       75
+       651
       ]
      ]
     }
