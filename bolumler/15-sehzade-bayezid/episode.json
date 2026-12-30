@@ -1,0 +1,468 @@
+{
+ "workdir": "work",
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "output": "cikti/Lala_Anlatiyor_15_Sehzade_Bayezid_1562.mp4",
+ "brand": "LALA ANLATIYOR",
+ "title": "Kanuni'nin 5 Torunu Öldürüldü",
+ "subtitle": "Şehzade Bayezid, 1562",
+ "kanca": {
+  "yazi": "KANUNİ'NİN 5 TORUNU ÖLDÜRÜLDÜ",
+  "gorsel": "00_hook",
+  "y": 0.7,
+  "punto": 88,
+  "efekt": [
+   "mum"
+  ],
+  "duraklama": 1
+ },
+ "haritalar": {
+  "kazvin": {
+   "baslik": "1559",
+   "altBaslik": "Bayezid'in İran'a kaçışı",
+   "duraklar": [
+    {
+     "ad": "Konya",
+     "lonlat": [
+      32.48,
+      37.87
+     ],
+     "alt": "Mayıs 1559"
+    },
+    {
+     "ad": "Amasya",
+     "lonlat": [
+      35.83,
+      40.65
+     ],
+     "alt": "Temmuz 1559"
+    },
+    {
+     "ad": "Kazvin",
+     "lonlat": [
+      50.0,
+      36.27
+     ],
+     "alt": "Ekim 1559"
+    }
+   ],
+   "hedefYazi": "KAZVİN",
+   "cerceve": [
+    [
+     29.0,
+     31.5
+    ],
+    [
+     53.5,
+     43.5
+    ]
+   ],
+   "baslikYeri": "sag-ust"
+  }
+ },
+ "sections": [
+  {
+   "label": "KAZVİN, 1562",
+   "pieces": [
+    {
+     "audio": "p01.wav",
+     "text": "Kanuni'nin beş torunu öldürüldü! Yanlarında babaları da vardı: Kanuni'nin öz oğlu Şehzade Bayezid. Yıl bin beş yüz altmış iki. Yer, bugün İran'da bulunan Kazvin şehri. Bayezid ve dört oğlu, iki yıldan uzun süredir burada tutuluyor. Temmuz ayında şehre Osmanlı elçileri geliyor. Ama onları kurtarmaya değil, teslim almaya geliyorlar. Beşinci torun ise çok uzakta, Bursa'da. Henüz üç yaşında. Peki dünyanın en güçlü padişahının oğlu, neden babasının en büyük rakibine sığındı? Ve Kanuni, oğlunu geri almak için neden bir servet ödemeyi kabul etti?",
+     "shots": [
+      [
+       "00_hook",
+       140
+      ],
+      [
+       "02_held_room",
+       90
+      ],
+      [
+       "01_qazvin",
+       70
+      ],
+      [
+       "03_envoys_arrive",
+       90
+      ],
+      [
+       "04_bursa",
+       70
+      ],
+      [
+       "05_sultan_map",
+       110
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "İKİ KARDEŞ",
+   "pieces": [
+    {
+     "audio": "p02.wav",
+     "text": "Hikâyenin başına dönelim. Bayezid bin beş yüz yirmi altıda İstanbul'da doğdu. Annesi Hürrem Sultan'dı. Kanuni'nin oğulları birer birer hayattan ayrıldı. Şehzade Mustafa'yı bin beş yüz elli üçte babası öldürttü. Aynı yıl Cihangir de öldü. Geriye iki kardeş kaldı: Selim ve Bayezid. İkisinin de annesi Hürrem'di. Ama taht tek kişilikti. Fatih'in kanunu, tahta çıkan şehzadenin kardeşlerini öldürtmesine izin veriyordu. Yani kaybeden yalnızca tahtı değil, canını da kaybedecekti. Bayezid bunu biliyordu ve bundan korkuyordu.",
+     "shots": [
+      [
+       "06_birth_topkapi",
+       60
+      ],
+      [
+       "07_family",
+       80
+      ],
+      [
+       "08_empty_cushions",
+       130
+      ],
+      [
+       "09_two_brothers",
+       110
+      ],
+      [
+       "10_law_book",
+       130
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "HÜRREM ÖLÜNCE",
+   "pieces": [
+    {
+     "audio": "p03.wav",
+     "text": "İki kardeşin arasında duran tek kişi anneleriydi. Bin beş yüz elli sekizin nisan ayında Hürrem Sultan öldü. Bayezid en büyük koruyucusunu kaybetti. Aynı yıl Kanuni iki oğlunun da yerini değiştirdi. Selim'i Konya'ya, Bayezid'i çok daha uzaktaki Amasya'ya gönderdi. Amasya, öldürülen ağabeyi Mustafa'nın da son görev yeriydi. Bayezid bunu hakaret saydı. Yola çıkmayı haftalarca geciktirdi. Sonunda Amasya'ya vardı, ama orada asker toplamaya başladı. Babasını sözünde durmamakla suçladı. Kanuni artık kararını vermişti: Selim'in yanında duracaktı. Şeyhülislam Ebussuud Efendi'den de fetva alındı. Bayezid artık bir şehzade değil, bir asi sayılıyordu.",
+     "shots": [
+      [
+       "11_hurrem_between",
+       70
+      ],
+      [
+       "12_hurrem_tomb",
+       100
+      ],
+      [
+       "13_two_roads",
+       120
+      ],
+      [
+       "14_amasya",
+       80
+      ],
+      [
+       "15_slow_march",
+       90
+      ],
+      [
+       "16_gather_army",
+       100
+      ],
+      [
+       "17_fatwa",
+       160
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "KONYA, 1559",
+   "pieces": [
+    {
+     "audio": "p04.wav",
+     "text": "Bin beş yüz elli dokuz yılının mayıs ayı. İki kardeşin orduları Konya'da karşı karşıya geldi. Savaş iki gün sürdü. Selim'in yanında padişahın gönderdiği askerler vardı. Bayezid yenildi ve Amasya'ya çekildi. Oradan babasına bir din adamı gönderip af diledi. Bayezid aynı zamanda şairdi. Babasına yazdığı şiir ülkenin her yerinde okundu. Şiirinde günahsız olduğunu söylüyor, babasına kendisine nasıl kıyacağını soruyordu. Kanuni'nin cevabı da şiirle anlatılır: Günahsızım deme bari, tövbe et canım oğlum. Ama af çıkmadı. Padişah, oğlunun yakalanmasını emretti.",
+     "shots": [
+      [
+       "18_konya_armies",
+       110
+      ],
+      [
+       "19_battle_dust",
+       80
+      ],
+      [
+       "20_retreat",
+       90
+      ],
+      [
+       "21_writing_poem",
+       170
+      ],
+      [
+       "22_sultan_reads",
+       110
+      ],
+      [
+       "23_order",
+       70
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ŞAHA SIĞINMAK",
+   "pieces": [
+    {
+     "audio": "p05.wav",
+     "text": "Temmuz ayında Bayezid dört oğlunu yanına aldı: Orhan, Osman, Mahmud ve Abdullah. En küçük oğlu geride, Bursa'da kaldı. Peşlerindeki askerleri aşıp İran'a geçtiler. Ekim ayında Kazvin'e vardılar. Şah Tahmasb onları törenle karşıladı, Bayezid'in başından aşağı mücevherler saçıldı. Ama bu misafirlik uzun sürmedi. Şah, elindeki şehzadenin ne kadar değerli olduğunu biliyordu. Altı ay sonra Bayezid'in askerlerini dağıttı, onu ve oğullarını hapsetti. Sonra pazarlık başladı. Kanuni bir ara oğlunu affetmeyi düşündü, ama Selim buna karşı çıktı. Anlaşmaya göre şaha bir milyon iki yüz bin altın ödenecek, Kars Kalesi de İran'a bırakılacaktı.",
+     "shots": [
+      [
+       "24_leaving_sons",
+       120
+      ],
+      [
+       "25_mountain_pass",
+       70
+      ],
+      [
+       "harita:kazvin",
+       120
+      ],
+      [
+       "26_welcome_jewels",
+       110
+      ],
+      [
+       "27_shah_thinks",
+       90
+      ],
+      [
+       "28_locked",
+       90
+      ],
+      [
+       "30_selim_refuses",
+       90
+      ],
+      [
+       "29_bargain",
+       90
+      ],
+      [
+       "31_kars",
+       50
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "label": "23 TEMMUZ 1562",
+   "pieces": [
+    {
+     "audio": "p06.wav",
+     "text": "On altı temmuz bin beş yüz altmış iki. Osmanlı elçileri Kazvin'e ulaştı. Bir hafta sonra Bayezid, Selim'in adamı Ali Ağa'ya teslim edildi. Bayezid ve dört oğlu orada öldürüldü. Bursa'daki üç yaşındaki oğlu da kurtulamadı. Şaha söz verilen paranın tamamı gitmedi. Beş yüz bin altın ve değerli hediyeler gönderildi. Bayezid ile dört oğlu Sivas'ta, surların dışında toprağa verildi. Türbeleri bugün ayakta değil. Dört yıl sonra Kanuni öldü. Tahta, hayatta kalan tek oğlu çıktı: İkinci Selim. Peki sizce Kanuni devletini mi korudu, yoksa bir babanın yapmaması gerekeni mi yaptı? Böyle hikâyeler için abone ol.",
+     "shots": [
+      [
+       "03_envoys_arrive",
+       70
+      ],
+      [
+       "32_handover",
+       80
+      ],
+      [
+       "33_five_turbans",
+       70
+      ],
+      [
+       "34_small_shoes",
+       60
+      ],
+      [
+       "35_gold_caravan",
+       90
+      ],
+      [
+       "36_sivas_tomb",
+       100
+      ],
+      [
+       "38_old_father",
+       60
+      ],
+      [
+       "37_selim_throne",
+       70
+      ],
+      [
+       "05_sultan_map",
+       80
+      ],
+      [
+       "35_lala_close",
+       50
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "10_law_book": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "21_writing_poem": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "22_sultan_reads": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "33_five_turbans": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "05_sultan_map": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "28_locked": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "27_shah_thinks": {
+   "hareket": "yaklas"
+  },
+  "37_selim_throne": {
+   "hareket": "yaklas"
+  },
+  "38_old_father": {
+   "hareket": "yaklas"
+  },
+  "34_small_shoes": {
+   "hareket": "yaklas"
+  },
+  "02_held_room": {
+   "hareket": "sakin"
+  },
+  "07_family": {
+   "hareket": "sakin"
+  },
+  "09_two_brothers": {
+   "hareket": "sakin"
+  },
+  "11_hurrem_between": {
+   "hareket": "sakin"
+  },
+  "13_two_roads": {
+   "hareket": "sakin"
+  },
+  "17_fatwa": {
+   "hareket": "sakin"
+  },
+  "26_welcome_jewels": {
+   "hareket": "sakin"
+  },
+  "29_bargain": {
+   "hareket": "sakin"
+  },
+  "30_selim_refuses": {
+   "hareket": "sakin"
+  },
+  "23_order": {
+   "hareket": "sakin"
+  },
+  "24_leaving_sons": {
+   "hareket": "sakin"
+  },
+  "32_handover": {
+   "hareket": "sakin"
+  },
+  "35_lala_close": {
+   "hareket": "sakin"
+  },
+  "01_qazvin": {
+   "hareket": "derin"
+  },
+  "04_bursa": {
+   "hareket": "derin"
+  },
+  "06_birth_topkapi": {
+   "hareket": "derin"
+  },
+  "08_empty_cushions": {
+   "hareket": "derin"
+  },
+  "12_hurrem_tomb": {
+   "hareket": "derin"
+  },
+  "14_amasya": {
+   "hareket": "derin"
+  },
+  "31_kars": {
+   "hareket": "derin"
+  },
+  "36_sivas_tomb": {
+   "hareket": "derin"
+  },
+  "25_mountain_pass": {
+   "hareket": "derin"
+  },
+  "16_gather_army": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "18_konya_armies": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "35_gold_caravan": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "19_battle_dust": {
+   "hareket": "derin",
+   "efekt": [
+    "duman",
+    "toz"
+   ]
+  },
+  "03_envoys_arrive": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "15_slow_march": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "20_retreat": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  }
+ }
+}

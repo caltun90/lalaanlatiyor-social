@@ -1,0 +1,337 @@
+{
+ "images_dir": "gorseller",
+ "audio_dir": "ses",
+ "brand": "LALA ANLATIYOR",
+ "title": "Kanuni'nin 5 Torunu Öldürüldü",
+ "subtitle": "",
+ "size": [
+  1080,
+  1920
+ ],
+ "layout": "dikey",
+ "workdir": "work_a",
+ "output": "../../videos/2027-01-01-sehzade-bayezid-kisa-a.mp4",
+ "kanca": {
+  "yazi": "KANUNİ'NİN 5 TORUNU ÖLDÜRÜLDÜ",
+  "gorsel": "00_hook",
+  "punto": 92,
+  "efekt": [
+   "mum"
+  ],
+  "duraklama": 1
+ },
+ "sections": [
+  {
+   "label": "",
+   "pieces": [
+    {
+     "audio": "ka.wav",
+     "text": "Kanuni'nin beş torunu öldürüldü! Peki neden? Bin beş yüz altmış iki, İran'ın Kazvin şehri. Kanuni'nin öz oğlu Şehzade Bayezid, dört oğluyla birlikte burada tutuluyor. Şehre Osmanlı elçileri geliyor. Ama kurtarmaya değil, teslim almaya. Hikâye yıllar önce başladı. Kanuni'nin oğulları birer birer hayattan ayrılmıştı. Şehzade Mustafa'yı babası öldürtmüştü. Geriye iki kardeş kaldı: Selim ve Bayezid. İkisinin de annesi Hürrem Sultan'dı. Ama taht tek kişilikti. Fatih'in kanunu, tahta çıkanın kardeşlerini öldürtmesine izin veriyordu. Kaybeden canını da kaybedecekti. Bin beş yüz elli sekizde Hürrem Sultan öldü. İki kardeşin arasında duran kimse kalmadı. Kanuni, Bayezid'i uzaktaki Amasya'ya gönderdi. Orası, öldürülen ağabeyi Mustafa'nın da son görev yeriydi. Bayezid bunu hakaret saydı, yola çıkmayı haftalarca geciktirdi. Amasya'ya varınca da asker toplamaya başladı. Kanuni, Selim'in yanında durdu. Bayezid için fetva alındı, artık bir asi sayılıyordu. Bir yıl sonra iki kardeşin orduları Konya'da karşı karşıya geldi. Savaş iki gün sürdü. Bayezid yenildi. Babasından af diledi. Bayezid şairdi ve babasına bir şiir yazdı. Bu şiir ülkenin her yerinde okundu. Günahsız olduğunu söylüyor, bana nasıl kıyarsın diye soruyordu. Kanuni'nin cevabı da şiirle anlatılır: Günahsızım deme bari, tövbe et canım oğlum. Ama af çıkmadı. Padişah, oğlunun yakalanmasını emretti. Bayezid dört oğlunu yanına aldı: Orhan, Osman, Mahmud ve Abdullah. En küçük oğlu Bursa'da kaldı. Babasının en büyük rakibine, İran şahına sığındılar. Şah Tahmasb onları törenle karşıladı, Bayezid'in başından aşağı mücevherler saçıldı. Altı ay sonra ise hepsini hapsetti. Çünkü elindeki şehzade bir servet değerindeydi. Pazarlık başladı. Kanuni bir ara oğlunu affetmeyi düşündü, ama Selim karşı çıktı. Anlaşmaya göre şaha bir milyon iki yüz bin altın ödenecek, Kars Kalesi de İran'a bırakılacaktı. Bin beş yüz altmış iki yılının temmuz ayında elçiler Kazvin'e ulaştı. Bayezid, Selim'in adamına teslim edildi. O ve dört oğlu orada öldürüldü. Bursa'daki oğlu da kurtulamadı. Henüz üç yaşındaydı. Şaha söz verilen paranın tamamı gitmedi, beş yüz bin altın gönderildi. Bayezid ile dört oğlu Sivas'ta toprağa verildi. Dört yıl sonra Kanuni öldü. Tahta, hayatta kalan tek oğlu çıktı: İkinci Selim. Peki Kanuni devletini mi korudu, yoksa bir babanın yapmaması gerekeni mi yaptı? Sen ne düşünüyorsun, yorumlara yaz. Böyle hikâyeler için takip et. Devamı YouTube'da, Lala Anlatıyor kanalında.",
+     "shots": [
+      [
+       "00_hook",
+       55
+      ],
+      [
+       "02_held_room",
+       60
+      ],
+      [
+       "03_envoys_arrive",
+       75
+      ],
+      [
+       "08_empty_cushions",
+       90
+      ],
+      [
+       "09_two_brothers",
+       60
+      ],
+      [
+       "07_family",
+       35
+      ],
+      [
+       "10_law_book",
+       110
+      ],
+      [
+       "12_hurrem_tomb",
+       50
+      ],
+      [
+       "11_hurrem_between",
+       50
+      ],
+      [
+       "14_amasya",
+       60
+      ],
+      [
+       "15_slow_march",
+       50
+      ],
+      [
+       "16_gather_army",
+       50
+      ],
+      [
+       "17_fatwa",
+       75
+      ],
+      [
+       "18_konya_armies",
+       55
+      ],
+      [
+       "20_retreat",
+       40
+      ],
+      [
+       "21_writing_poem",
+       120
+      ],
+      [
+       "22_sultan_reads",
+       75
+      ],
+      [
+       "23_order",
+       55
+      ],
+      [
+       "24_leaving_sons",
+       90
+      ],
+      [
+       "25_mountain_pass",
+       55
+      ],
+      [
+       "26_welcome_jewels",
+       90
+      ],
+      [
+       "28_locked",
+       40
+      ],
+      [
+       "27_shah_thinks",
+       70
+      ],
+      [
+       "30_selim_refuses",
+       70
+      ],
+      [
+       "29_bargain",
+       75
+      ],
+      [
+       "31_kars",
+       35
+      ],
+      [
+       "32_handover",
+       90
+      ],
+      [
+       "33_five_turbans",
+       45
+      ],
+      [
+       "34_small_shoes",
+       60
+      ],
+      [
+       "35_gold_caravan",
+       75
+      ],
+      [
+       "38_old_father",
+       35
+      ],
+      [
+       "37_selim_throne",
+       55
+      ],
+      [
+       "05_sultan_map",
+       90
+      ],
+      [
+       "35_lala_close",
+       75
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hareketler": {
+  "00_hook": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "10_law_book": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "21_writing_poem": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "22_sultan_reads": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "33_five_turbans": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "05_sultan_map": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "28_locked": {
+   "hareket": "yaklas",
+   "efekt": [
+    "mum"
+   ]
+  },
+  "27_shah_thinks": {
+   "hareket": "yaklas"
+  },
+  "37_selim_throne": {
+   "hareket": "yaklas"
+  },
+  "38_old_father": {
+   "hareket": "yaklas"
+  },
+  "34_small_shoes": {
+   "hareket": "yaklas"
+  },
+  "02_held_room": {
+   "hareket": "sakin"
+  },
+  "07_family": {
+   "hareket": "sakin"
+  },
+  "09_two_brothers": {
+   "hareket": "sakin"
+  },
+  "11_hurrem_between": {
+   "hareket": "sakin"
+  },
+  "13_two_roads": {
+   "hareket": "sakin"
+  },
+  "17_fatwa": {
+   "hareket": "sakin"
+  },
+  "26_welcome_jewels": {
+   "hareket": "sakin"
+  },
+  "29_bargain": {
+   "hareket": "sakin"
+  },
+  "30_selim_refuses": {
+   "hareket": "sakin"
+  },
+  "23_order": {
+   "hareket": "sakin"
+  },
+  "24_leaving_sons": {
+   "hareket": "sakin"
+  },
+  "32_handover": {
+   "hareket": "sakin"
+  },
+  "35_lala_close": {
+   "hareket": "sakin"
+  },
+  "01_qazvin": {
+   "hareket": "derin"
+  },
+  "04_bursa": {
+   "hareket": "derin"
+  },
+  "06_birth_topkapi": {
+   "hareket": "derin"
+  },
+  "08_empty_cushions": {
+   "hareket": "derin"
+  },
+  "12_hurrem_tomb": {
+   "hareket": "derin"
+  },
+  "14_amasya": {
+   "hareket": "derin"
+  },
+  "31_kars": {
+   "hareket": "derin"
+  },
+  "36_sivas_tomb": {
+   "hareket": "derin"
+  },
+  "25_mountain_pass": {
+   "hareket": "derin"
+  },
+  "16_gather_army": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "18_konya_armies": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "35_gold_caravan": {
+   "hareket": "derin",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "19_battle_dust": {
+   "hareket": "derin",
+   "efekt": [
+    "duman",
+    "toz"
+   ]
+  },
+  "03_envoys_arrive": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  },
+  "15_slow_march": {
+   "hareket": "takip",
+   "yon": "sag"
+  },
+  "20_retreat": {
+   "hareket": "takip",
+   "yon": "sag",
+   "efekt": [
+    "toz"
+   ]
+  }
+ }
+}
