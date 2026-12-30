@@ -69,7 +69,7 @@
      "text": "Kanuni'nin beş torunu öldürüldü! Yanlarında babaları da vardı: Kanuni'nin öz oğlu Şehzade Bayezid. Yıl bin beş yüz altmış iki. Yer, bugün İran'da bulunan Kazvin şehri. Bayezid ve dört oğlu, iki yıldan uzun süredir burada tutuluyor. Temmuz ayında şehre Osmanlı elçileri geliyor. Ama onları kurtarmaya değil, teslim almaya geliyorlar. Beşinci torun ise çok uzakta, Bursa'da. Henüz üç yaşında. Peki dünyanın en güçlü padişahının oğlu, neden babasının en büyük rakibine sığındı? Ve Kanuni, oğlunu geri almak için neden bir servet ödemeyi kabul etti?",
      "shots": [
       [
-       "00_hook",
+       "klip:00_hook",
        140
       ],
       [
@@ -86,11 +86,15 @@
       ],
       [
        "04_bursa",
-       70
+       60
+      ],
+      [
+       "klip:25_mountain_pass",
+       90
       ],
       [
        "05_sultan_map",
-       110
+       80
       ]
      ]
     }
@@ -186,7 +190,7 @@
        90
       ],
       [
-       "21_writing_poem",
+       "klip:21_writing_poem",
        170
       ],
       [
@@ -210,39 +214,35 @@
      "shots": [
       [
        "24_leaving_sons",
-       120
-      ],
-      [
-       "25_mountain_pass",
        70
       ],
       [
        "harita:kazvin",
-       120
+       150
       ],
       [
-       "26_welcome_jewels",
-       110
+       "klip:26_welcome_jewels",
+       130
       ],
       [
        "27_shah_thinks",
-       90
+       70
       ],
       [
        "28_locked",
-       90
+       95
       ],
       [
        "30_selim_refuses",
-       90
+       85
       ],
       [
        "29_bargain",
-       90
+       75
       ],
       [
        "31_kars",
-       50
+       45
       ]
      ]
     }

@@ -43,7 +43,7 @@ Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülten
   5. Pargalı İbrahim Paşa, 1536: "Kanuni en yakın dostunu boğdurdu."
   6. Abdülaziz, 1876: "Tahttan indirildi, 5 gün sonra öldü."
   7. Deli İbrahim, 1648: "Tahttan indirildi, 10 gün sonra boğuldu."
-  8. Şehzade Bayezid, 1562: "Kanuni ikinci oğlunu da öldürttü."
+  8. Şehzade Bayezid, 1562: "Kanuni'nin beş torunu öldürüldü!" (15-sehzade-bayezid; Cem 30 Aralık 2026'da öne aldı, yayın 1 Ocak 2027)
   9. Yavuz ve II. Bayezid, 1512: "Oğlu tahttan indirdi, babası yolda öldü."
   10. Vaka-i Hayriye, 1826: "Padişah kendi ordusunu topa tuttu."
   11. Cem Sultan: "Papa'nın esiri Osmanlı şehzadesi."
@@ -87,7 +87,7 @@ Kaynak: vidIQ'nun 2026'da en çok tıklanan üç rehberi (1 Aralık 2026 bülten
 ## 5. Günlük akış
 
 1. Depoyu `add_repo` ile push yetkisiyle ekle, klonla, `git push --dry-run origin HEAD:main` ile yetkiyi sına. Bu kiti ve `log.json` dosyasını oku.
-2. Sıradaki "hazir" bölümü "Konu seçimi" bölümündeki sıraya göre seç. Yoksa bölüm 4'teki kurala göre bildir ve dur.
+2. EN ERKEN TARİHİ (30 Aralık 2026): log.json kaydında `en_erken` alanı varsa ve o tarih bugünden sonraysa bölüm bugün "hazir" sayılmaz, dokunma; başka hazır bölüm yoksa Cem'e "Bugün yayın yok, sıradaki <ad> <tarih> günü çıkacak" yaz ve dur. Tarih geldiyse ya da geçtiyse o bölüm ilk sıradadır. Sonra: sıradaki "hazir" bölümü "Konu seçimi" bölümündeki sıraya göre seç. Yoksa bölüm 4'teki kurala göre bildir ve dur.
 3. Ses: bölüm 6. Eksik `pNN.wav` dosyalarını üret, depoya koy.
 4. Uzun video: bölüm 7.
 5. Kısa özetler: bölüm 8.
@@ -188,3 +188,4 @@ Kısa videolar (Buffer API):
 - (17 Aralık 2026) Kısa videonun kancası 1,8 sn'nin üstünde bitiyorsa `-ig.mp4` başındaki kapağı 0,2 yerine 0,1 sn yap (3 kare, `-t 0.1` iki yerde); 0,2 sn kancayı 2 saniyenin üstüne itiyor. Buffer'da `VideoAssetInput.url` artık deprecated görünüyor ama 17 Aralık'ta hâlâ çalıştı.
 - (18 Aralık 2026) Betiğin `duraklama` tahmini kanca cümlesinin ortasındaki kısa sessizliği (ör. "çoktan | ölmüştü") cümle sonu sanabiliyor: kanca 15 heceyi geçiyorsa ses 1,4x ile bile 2 saniyeye sığmaz. Kancayı sherpa-onnx ile dinleyerek doğrula (`recognizer()` ile ilk 1,95 sn); sığmıyorsa mevcut seslerden daha kısa bir cümleyi kanca olarak başa ekle. Gemini 503 (high demand) de istek sayılır: sınıra yaklaşınca iki parçayı tek istekte üretip aradaki en uzun sessizlikten böl.
 - (19 Aralık 2026) Buffer şemasında `VideoAssetInput.url` artık yalnızca `includeDeprecated:true` ile görünüyor (14 Nisan 2027'de kalkacak); yerine dosya `uploads.buffer.com/uploads` (tus) ile yüklenip asset `id` ile eklenmeli, ama bu oturumun ağı uploads.buffer.com'a izin vermiyor (403). 19 Aralık'ta `url` hâlâ çalıştı; Nisan 2027'den önce Cem'in ağ izinlerine uploads.buffer.com eklenmeli.
+- (30 Aralık 2026) Stok oturumu (15-sehzade-bayezid), 39 görsel yaklaşık 6 dakikada kuyruğa girdi: Flow'da karakter sayfasını ekleme, arama ve istem yazma sayfa içi JS ile, gönderme gerçek Enter tuşuyla yapıldı (tıklama gerekmedi). İstemler depoya push edilip sayfada raw.githubusercontent.com'dan okundu; ızgara kaydırılarak bütün görseller toplanıp tek JSON dosyası (base64) olarak indirildi. Veo klipleri Kareler > Başlat ile; kutudaki İndir düğmesi 720p'yi doğrudan indirir. Yeni kontrol maddeleri: dürbün gibi dönem hatası, kaftanda zambak (fleur-de-lis) deseni. `araclar/kapak_yan.py`: kalabalık aile sahnelerinde yazıyı sola, kişileri sağa koyan yatay kapak.
